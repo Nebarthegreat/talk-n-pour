@@ -72,7 +72,25 @@
 
   function namesOf(recipe) {
     var names = [recipe.name].concat(recipe.aliases || []);
-    return names.map(normalize).filter(Boolean);
+    var out = [];
+    names.map(normalize).filter(Boolean).forEach(function (n) {
+      if (out.indexOf(n) === -1) out.push(n);
+      // Also compare with filler words removed, so "jack and coke" matches "jack coke".
+      var st = stripFiller(n);
+      if (st && out.indexOf(st) === -1) out.push(st);
+    });
+    return out;
+  }
+
+  function isDive(recipe) { return recipe && recipe.category === "dive-bar"; }
+
+  // Exact hit: the query (raw or filler-stripped) equals the recipe name or an alias.
+  function isExact(transcript, recipe) {
+    var raw = normalize(transcript), q = stripFiller(transcript);
+    var names = [recipe.name].concat(recipe.aliases || []).map(normalize);
+    return names.some(function (n) {
+      return n === raw || n === q || stripFiller(n) === q || n.replace(/\s/g, "") === raw.replace(/\s/g, "");
+    });
   }
 
   function scoreAgainst(query, recipe) {
@@ -101,18 +119,36 @@
     var query = stripFiller(transcript);
     if (!raw) return { status: "none", recipe: null, score: 0, suggestions: recipes.slice(0, 3), query: "" };
 
-    var scored = recipes.map(function (r) {
+    var scored = recipes.map(function (r, i) {
       // Score both the stripped query and the raw text; aliases like "of" can be filler-stripped away.
-      return { recipe: r, score: Math.max(scoreAgainst(query, r), scoreAgainst(raw, r) * 0.98) };
-    }).sort(function (x, y) { return y.score - x.score; });
+      return { recipe: r, i: i, exact: isExact(transcript, r),
+               score: Math.max(scoreAgainst(query, r), scoreAgainst(raw, r) * 0.98) };
+    }).sort(function (x, y) {
+      if (y.score !== x.score) return y.score - x.score;
+      // Tie: Dive Bar wins, then list order.
+      if (isDive(x.recipe) !== isDive(y.recipe)) return isDive(x.recipe) ? -1 : 1;
+      return x.i - y.i;
+    });
 
     var top = scored[0];
     var suggestions = scored.slice(0, 3).map(function (s) { return s.recipe; });
 
     if (top && top.score >= 0.72) {
-      // Two different drinks nearly tied -> ask which one.
+      // An exact name/alias hit beats fuzzy neighbours ("margarita" vs "Classic Margarita (fresh lime)").
+      var exacts = scored.filter(function (s) { return s.exact && s.score >= 0.72; });
+      if (exacts.length) {
+        var pick = exacts.find(function (s) { return isDive(s.recipe); }) || exacts[0];
+        return { status: "match", recipe: pick.recipe, score: pick.score, suggestions: suggestions, query: query };
+      }
+      // Two different drinks nearly tied -> ask which one, unless one is Dive Bar and the other isn't.
       var second = scored[1];
       if (second && top.score < 0.97 && top.score - second.score < 0.04) {
+        if (isDive(top.recipe) && !isDive(second.recipe)) {
+          return { status: "match", recipe: top.recipe, score: top.score, suggestions: suggestions, query: query };
+        }
+        if (!isDive(top.recipe) && isDive(second.recipe) && second.score >= 0.72) {
+          return { status: "match", recipe: second.recipe, score: second.score, suggestions: suggestions, query: query };
+        }
         return { status: "ambiguous", recipe: top.recipe, score: top.score, suggestions: suggestions, query: query };
       }
       return { status: "match", recipe: top.recipe, score: top.score, suggestions: suggestions, query: query };
@@ -177,6 +213,7 @@
     levenshtein: levenshtein,
     similarity: similarity,
     findRecipe: findRecipe,
+    isExact: isExact,
     parseCommand: parseCommand,
     recipeLines: recipeLines,
     speakable: speakable

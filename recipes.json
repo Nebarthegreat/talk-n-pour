@@ -1,7 +1,191 @@
 {
-  "version": 1,
-  "note": "Standard specs in US ounces (oz). 1 oz = 30 ml. Based on widely accepted IBA-style specs; bars vary.",
+  "version": 2,
+  "categories": [
+    {
+      "id": "dive-bar",
+      "label": "Dive Bar",
+      "primary": true
+    },
+    {
+      "id": "complex-classics",
+      "label": "Complex Classics",
+      "primary": false
+    }
+  ],
+  "note": "Specs in US ounces (oz). 1 oz = 30 ml. Dive Bar = well/standard dive-bar builds (primary). Complex Classics = craft/IBA-style builds, kept for training and data collection. Bars vary.",
   "recipes": [
+    {
+      "id": "whiskey-coke",
+      "name": "Whiskey & Coke",
+      "aliases": [
+        "jack and coke",
+        "jack coke",
+        "whiskey coke",
+        "whisky coke",
+        "whiskey and coke",
+        "jack and cola",
+        "whiskey cola",
+        "jack daniels and coke"
+      ],
+      "glass": "rocks or highball glass",
+      "ingredients": [
+        {
+          "amount": "1 1/2 oz",
+          "item": "whiskey"
+        },
+        {
+          "amount": "top with",
+          "item": "Coke"
+        }
+      ],
+      "garnish": "lime wedge, optional",
+      "steps": [
+        "Fill the glass with ice.",
+        "Add the whiskey.",
+        "Top with Coke and stir gently."
+      ],
+      "category": "dive-bar"
+    },
+    {
+      "id": "vodka-cranberry",
+      "name": "Vodka Cranberry",
+      "aliases": [
+        "vodka cran",
+        "cape codder",
+        "cape cod",
+        "vodka cranberries",
+        "vodka and cranberry"
+      ],
+      "glass": "highball glass",
+      "ingredients": [
+        {
+          "amount": "1 1/2 oz",
+          "item": "vodka"
+        },
+        {
+          "amount": "top with",
+          "item": "cranberry juice"
+        }
+      ],
+      "garnish": "lime wedge",
+      "steps": [
+        "Fill the glass with ice.",
+        "Add the vodka.",
+        "Top with cranberry juice and stir.",
+        "Squeeze in the lime wedge and drop it in."
+      ],
+      "category": "dive-bar"
+    },
+    {
+      "id": "rum-coke",
+      "name": "Rum & Coke",
+      "aliases": [
+        "rum coke",
+        "rum and coke",
+        "cuba libre",
+        "rum and cola",
+        "rum cola",
+        "bacardi and coke"
+      ],
+      "glass": "highball glass",
+      "ingredients": [
+        {
+          "amount": "1 1/2 oz",
+          "item": "rum"
+        },
+        {
+          "amount": "top with",
+          "item": "Coke"
+        }
+      ],
+      "garnish": "lime wedge",
+      "steps": [
+        "Fill the glass with ice.",
+        "Add the rum.",
+        "Top with Coke and stir gently.",
+        "Squeeze in the lime wedge and drop it in."
+      ],
+      "category": "dive-bar"
+    },
+    {
+      "id": "vodka-soda",
+      "name": "Vodka Soda",
+      "aliases": [
+        "vodka sodas",
+        "vodka and soda",
+        "vodka club soda"
+      ],
+      "glass": "highball glass",
+      "ingredients": [
+        {
+          "amount": "1 1/2 oz",
+          "item": "vodka"
+        },
+        {
+          "amount": "top with",
+          "item": "soda water"
+        }
+      ],
+      "garnish": "lime wedge",
+      "steps": [
+        "Fill the glass with ice.",
+        "Add the vodka.",
+        "Top with soda water and stir gently.",
+        "Squeeze in the lime wedge and drop it in."
+      ],
+      "category": "dive-bar"
+    },
+    {
+      "id": "long-island",
+      "name": "Long Island Iced Tea",
+      "aliases": [
+        "long island",
+        "long islands",
+        "long island ice tea",
+        "lit",
+        "l i t",
+        "long island iced teas"
+      ],
+      "glass": "pint or highball glass",
+      "ingredients": [
+        {
+          "amount": "1/2 oz",
+          "item": "vodka"
+        },
+        {
+          "amount": "1/2 oz",
+          "item": "gin"
+        },
+        {
+          "amount": "1/2 oz",
+          "item": "white rum"
+        },
+        {
+          "amount": "1/2 oz",
+          "item": "tequila"
+        },
+        {
+          "amount": "1/2 oz",
+          "item": "triple sec"
+        },
+        {
+          "amount": "1 oz",
+          "item": "sour mix"
+        },
+        {
+          "amount": "a splash of",
+          "item": "Coke"
+        }
+      ],
+      "garnish": "lemon wedge",
+      "steps": [
+        "Fill the glass with ice.",
+        "Add the vodka, gin, rum, tequila, and triple sec.",
+        "Add the sour mix.",
+        "Top with a splash of Coke and stir."
+      ],
+      "category": "dive-bar"
+    },
     {
       "id": "margarita",
       "name": "Margarita",
@@ -9,8 +193,507 @@
         "marg",
         "margs",
         "margaritas",
-        "classic margarita",
+        "well margarita",
+        "margarita on the rocks",
+        "rocks margarita",
         "tequila margarita"
+      ],
+      "glass": "rocks glass",
+      "ingredients": [
+        {
+          "amount": "1 1/2 oz",
+          "item": "tequila"
+        },
+        {
+          "amount": "1/2 oz",
+          "item": "triple sec"
+        },
+        {
+          "amount": "2 oz",
+          "item": "sour mix"
+        }
+      ],
+      "garnish": "salt rim and a lime wedge",
+      "steps": [
+        "Salt the rim of the glass.",
+        "Fill the glass with ice.",
+        "Add the tequila, triple sec, and sour mix, and stir.",
+        "Garnish with the lime wedge."
+      ],
+      "category": "dive-bar"
+    },
+    {
+      "id": "gin-tonic",
+      "name": "Gin & Tonic",
+      "aliases": [
+        "gin tonic",
+        "gin and tonic",
+        "g and t",
+        "gnt",
+        "gin n tonic"
+      ],
+      "glass": "highball glass",
+      "ingredients": [
+        {
+          "amount": "1 1/2 oz",
+          "item": "gin"
+        },
+        {
+          "amount": "top with",
+          "item": "tonic water"
+        }
+      ],
+      "garnish": "lime wedge",
+      "steps": [
+        "Fill the glass with ice.",
+        "Add the gin.",
+        "Top with tonic water and stir gently.",
+        "Squeeze in the lime wedge and drop it in."
+      ],
+      "category": "dive-bar"
+    },
+    {
+      "id": "screwdriver",
+      "name": "Screwdriver",
+      "aliases": [
+        "screwdrivers",
+        "screw driver",
+        "vodka orange",
+        "vodka and orange juice"
+      ],
+      "glass": "highball glass",
+      "ingredients": [
+        {
+          "amount": "1 1/2 oz",
+          "item": "vodka"
+        },
+        {
+          "amount": "top with",
+          "item": "orange juice"
+        }
+      ],
+      "garnish": "orange slice, optional",
+      "steps": [
+        "Fill the glass with ice.",
+        "Add the vodka.",
+        "Top with orange juice and stir."
+      ],
+      "category": "dive-bar"
+    },
+    {
+      "id": "jager-bomb",
+      "name": "Jäger Bomb",
+      "aliases": [
+        "jager bomb",
+        "jager bombs",
+        "yeager bomb",
+        "jager",
+        "jagermeister bomb",
+        "yager bomb",
+        "jaeger bomb",
+        "jager bomb shot"
+      ],
+      "glass": "shot glass dropped into a pint glass",
+      "ingredients": [
+        {
+          "amount": "1 1/2 oz",
+          "item": "Jägermeister, in a shot glass"
+        },
+        {
+          "amount": "about 4 oz",
+          "item": "Red Bull, in a pint glass"
+        }
+      ],
+      "steps": [
+        "Pour about 4 ounces of Red Bull into the pint glass.",
+        "Pour the Jägermeister into the shot glass.",
+        "Drop the shot into the Red Bull.",
+        "Drink it right away."
+      ],
+      "category": "dive-bar"
+    },
+    {
+      "id": "green-tea-shot",
+      "name": "Green Tea Shot",
+      "aliases": [
+        "irish green tea",
+        "green tea shots",
+        "green tea",
+        "irish green tea shot"
+      ],
+      "glass": "shot glass",
+      "ingredients": [
+        {
+          "amount": "1/2 oz",
+          "item": "Jameson"
+        },
+        {
+          "amount": "1/2 oz",
+          "item": "peach schnapps"
+        },
+        {
+          "amount": "1/2 oz",
+          "item": "sour mix"
+        },
+        {
+          "amount": "a splash of",
+          "item": "Sprite"
+        }
+      ],
+      "steps": [
+        "Add the Jameson, peach schnapps, and sour mix to a shaker with ice.",
+        "Shake well.",
+        "Strain into the shot glass.",
+        "Top with a splash of Sprite."
+      ],
+      "category": "dive-bar"
+    },
+    {
+      "id": "lemon-drop-shot",
+      "name": "Lemon Drop Shot",
+      "aliases": [
+        "lemon drop shots",
+        "lemon drop",
+        "lemon drops",
+        "lemon drop martini shot"
+      ],
+      "glass": "shot glass",
+      "ingredients": [
+        {
+          "amount": "1 oz",
+          "item": "citrus vodka"
+        },
+        {
+          "amount": "1/2 oz",
+          "item": "triple sec"
+        },
+        {
+          "amount": "1/2 oz",
+          "item": "sour mix"
+        }
+      ],
+      "garnish": "sugar rim",
+      "steps": [
+        "Rim the shot glass with sugar.",
+        "Add all ingredients to a shaker with ice.",
+        "Shake well.",
+        "Strain into the shot glass."
+      ],
+      "category": "dive-bar"
+    },
+    {
+      "id": "whiskey-sour",
+      "name": "Whiskey Sour",
+      "aliases": [
+        "whisky sour",
+        "whiskey sours",
+        "bourbon sour",
+        "whiskey sour cocktail"
+      ],
+      "glass": "rocks glass",
+      "ingredients": [
+        {
+          "amount": "2 oz",
+          "item": "whiskey"
+        },
+        {
+          "amount": "1 oz",
+          "item": "sour mix, or 3/4 oz lemon juice plus 3/4 oz simple syrup"
+        }
+      ],
+      "garnish": "cherry and an orange slice, optional",
+      "steps": [
+        "Fill the glass with ice.",
+        "Add the whiskey and sour mix.",
+        "Stir well."
+      ],
+      "category": "dive-bar"
+    },
+    {
+      "id": "bloody-mary",
+      "name": "Bloody Mary",
+      "aliases": [
+        "bloody marys",
+        "bloody marie",
+        "blood mary",
+        "bloody"
+      ],
+      "glass": "pint or highball glass",
+      "ingredients": [
+        {
+          "amount": "1 1/2 oz",
+          "item": "vodka"
+        },
+        {
+          "amount": "4 oz",
+          "item": "Bloody Mary mix"
+        }
+      ],
+      "garnish": "celery stalk and a lime wedge",
+      "steps": [
+        "Fill the glass with ice.",
+        "Add the vodka and Bloody Mary mix.",
+        "Stir gently.",
+        "Garnish with celery and lime."
+      ],
+      "category": "dive-bar"
+    },
+    {
+      "id": "moscow-mule",
+      "name": "Moscow Mule",
+      "aliases": [
+        "moscow mules",
+        "mule",
+        "mules",
+        "moskow mule",
+        "moscow meal"
+      ],
+      "glass": "copper mug or rocks glass",
+      "ingredients": [
+        {
+          "amount": "1 1/2 oz",
+          "item": "vodka"
+        },
+        {
+          "amount": "1/2 oz",
+          "item": "lime juice"
+        },
+        {
+          "amount": "top with",
+          "item": "ginger beer"
+        }
+      ],
+      "garnish": "lime wedge",
+      "steps": [
+        "Fill the mug with ice.",
+        "Add the vodka and lime juice.",
+        "Top with ginger beer and stir gently."
+      ],
+      "category": "dive-bar"
+    },
+    {
+      "id": "seven-seven",
+      "name": "Seven & Seven",
+      "aliases": [
+        "7 and 7",
+        "seven seven",
+        "7 7",
+        "seven and seven",
+        "seagrams and seven",
+        "seagrams 7 and 7up",
+        "seven and 7"
+      ],
+      "glass": "highball glass",
+      "ingredients": [
+        {
+          "amount": "1 1/2 oz",
+          "item": "Seagram's 7"
+        },
+        {
+          "amount": "top with",
+          "item": "7UP"
+        }
+      ],
+      "garnish": "lemon or lime wedge, optional",
+      "steps": [
+        "Fill the glass with ice.",
+        "Add the Seagram's 7.",
+        "Top with 7UP and stir gently."
+      ],
+      "category": "dive-bar"
+    },
+    {
+      "id": "white-russian",
+      "name": "White Russian",
+      "aliases": [
+        "white russians",
+        "white russian cocktail"
+      ],
+      "glass": "rocks glass",
+      "ingredients": [
+        {
+          "amount": "1 1/2 oz",
+          "item": "vodka"
+        },
+        {
+          "amount": "3/4 oz",
+          "item": "Kahlúa"
+        },
+        {
+          "amount": "1 oz",
+          "item": "cream"
+        }
+      ],
+      "steps": [
+        "Fill the glass with ice.",
+        "Add the vodka and Kahlúa.",
+        "Float the cream on top, or stir it in."
+      ],
+      "category": "dive-bar"
+    },
+    {
+      "id": "kamikaze",
+      "name": "Kamikaze",
+      "aliases": [
+        "kamikazes",
+        "kamikaze shot",
+        "comma kaze",
+        "kami kaze"
+      ],
+      "glass": "shot glass or rocks glass",
+      "ingredients": [
+        {
+          "amount": "1 oz",
+          "item": "vodka"
+        },
+        {
+          "amount": "1/2 oz",
+          "item": "triple sec"
+        },
+        {
+          "amount": "1/2 oz",
+          "item": "lime juice"
+        }
+      ],
+      "garnish": "lime wedge, optional",
+      "steps": [
+        "Add all ingredients to a shaker with ice.",
+        "Shake well.",
+        "Strain into the shot glass, or into a rocks glass over ice."
+      ],
+      "category": "dive-bar"
+    },
+    {
+      "id": "vegas-bomb",
+      "name": "Vegas Bomb",
+      "aliases": [
+        "vegas bombs",
+        "vegas bomb shot",
+        "vegas",
+        "vegas bom"
+      ],
+      "glass": "shot glass dropped into a pint glass",
+      "ingredients": [
+        {
+          "amount": "1/2 oz",
+          "item": "Crown Royal"
+        },
+        {
+          "amount": "1/2 oz",
+          "item": "peach schnapps"
+        },
+        {
+          "amount": "1/2 oz",
+          "item": "cranberry juice"
+        },
+        {
+          "amount": "about 4 oz",
+          "item": "Red Bull, in a pint glass"
+        }
+      ],
+      "steps": [
+        "Pour about 4 ounces of Red Bull into the pint glass.",
+        "Add the Crown Royal, peach schnapps, and cranberry to a shot glass.",
+        "Drop the shot into the Red Bull.",
+        "Drink it right away."
+      ],
+      "category": "dive-bar"
+    },
+    {
+      "id": "old-fashioned",
+      "name": "Old Fashioned",
+      "aliases": [
+        "of",
+        "o f",
+        "old fashion",
+        "old fashions",
+        "old fashioned whiskey",
+        "old fashioned cocktail"
+      ],
+      "glass": "rocks glass",
+      "ingredients": [
+        {
+          "amount": "2 oz",
+          "item": "whiskey"
+        },
+        {
+          "amount": "1/4 oz",
+          "item": "simple syrup, or one sugar cube"
+        },
+        {
+          "amount": "2 dashes",
+          "item": "Angostura bitters"
+        }
+      ],
+      "garnish": "orange peel",
+      "steps": [
+        "Add the sugar and bitters to the glass and stir to dissolve.",
+        "Add the whiskey and ice.",
+        "Stir until chilled.",
+        "Garnish with the orange peel."
+      ],
+      "category": "dive-bar"
+    },
+    {
+      "id": "amf",
+      "name": "AMF",
+      "aliases": [
+        "adios",
+        "amf drink",
+        "a m f",
+        "adios drink",
+        "amf"
+      ],
+      "glass": "pint or highball glass",
+      "ingredients": [
+        {
+          "amount": "1/2 oz",
+          "item": "vodka"
+        },
+        {
+          "amount": "1/2 oz",
+          "item": "gin"
+        },
+        {
+          "amount": "1/2 oz",
+          "item": "rum"
+        },
+        {
+          "amount": "1/2 oz",
+          "item": "tequila"
+        },
+        {
+          "amount": "1/2 oz",
+          "item": "blue curaçao"
+        },
+        {
+          "amount": "2 oz",
+          "item": "sour mix"
+        },
+        {
+          "amount": "top with",
+          "item": "Sprite"
+        }
+      ],
+      "garnish": "lemon wedge, optional",
+      "steps": [
+        "Fill the glass with ice.",
+        "Add the vodka, gin, rum, tequila, and blue curaçao.",
+        "Add the sour mix.",
+        "Top with Sprite and stir gently."
+      ],
+      "category": "dive-bar"
+    },
+    {
+      "id": "classic-margarita",
+      "name": "Classic Margarita (fresh lime)",
+      "aliases": [
+        "classic margarita",
+        "fresh lime margarita",
+        "fresh margarita",
+        "margarita up",
+        "craft margarita",
+        "classic margaritas"
       ],
       "glass": "rocks glass or margarita glass",
       "ingredients": [
@@ -33,45 +716,8 @@
         "Add all ingredients to a shaker with ice.",
         "Shake well.",
         "Strain into the glass over fresh ice, or serve up."
-      ]
-    },
-    {
-      "id": "old-fashioned",
-      "name": "Old Fashioned",
-      "aliases": [
-        "of",
-        "o f",
-        "old fashion",
-        "old fashions",
-        "old fashioned whiskey",
-        "old fashioned cocktail"
       ],
-      "glass": "rocks glass",
-      "ingredients": [
-        {
-          "amount": "2 oz",
-          "item": "bourbon or rye"
-        },
-        {
-          "amount": "1/4 oz",
-          "item": "simple syrup, or one sugar cube"
-        },
-        {
-          "amount": "2 dashes",
-          "item": "Angostura bitters"
-        },
-        {
-          "amount": "a splash of",
-          "item": "water, only if using a sugar cube"
-        }
-      ],
-      "garnish": "orange peel",
-      "steps": [
-        "Add the sugar and bitters to the glass, with the splash of water if using a cube, and stir to dissolve.",
-        "Add the whiskey and a large ice cube.",
-        "Stir gently until chilled.",
-        "Express the orange peel over the drink and drop it in."
-      ]
+      "category": "complex-classics"
     },
     {
       "id": "mojito",
@@ -111,7 +757,8 @@
         "Add the lime juice and fill the glass with crushed ice.",
         "Add the rum and stir well.",
         "Top with soda water."
-      ]
+      ],
+      "category": "complex-classics"
     },
     {
       "id": "cosmopolitan",
@@ -146,7 +793,8 @@
         "Add all ingredients to a shaker with ice.",
         "Shake well until chilled.",
         "Strain into a chilled cocktail glass."
-      ]
+      ],
+      "category": "complex-classics"
     },
     {
       "id": "manhattan",
@@ -176,7 +824,8 @@
         "Add all ingredients to a mixing glass with ice.",
         "Stir until well chilled.",
         "Strain into a chilled cocktail glass."
-      ]
+      ],
+      "category": "complex-classics"
     },
     {
       "id": "martini",
@@ -203,7 +852,8 @@
         "Add the gin and vermouth to a mixing glass with ice.",
         "Stir until well chilled.",
         "Strain into a chilled cocktail glass."
-      ]
+      ],
+      "category": "complex-classics"
     },
     {
       "id": "daiquiri",
@@ -236,43 +886,8 @@
         "Add all ingredients to a shaker with ice.",
         "Shake well until chilled.",
         "Strain into a chilled cocktail glass."
-      ]
-    },
-    {
-      "id": "whiskey-sour",
-      "name": "Whiskey Sour",
-      "aliases": [
-        "whisky sour",
-        "whiskey sours",
-        "bourbon sour",
-        "whiskey sour cocktail"
       ],
-      "glass": "rocks glass or coupe",
-      "ingredients": [
-        {
-          "amount": "1 1/2 oz",
-          "item": "bourbon"
-        },
-        {
-          "amount": "3/4 oz",
-          "item": "fresh lemon juice"
-        },
-        {
-          "amount": "1/2 oz",
-          "item": "simple syrup"
-        },
-        {
-          "amount": "1",
-          "item": "egg white, optional"
-        }
-      ],
-      "garnish": "Angostura drops on the foam, optional",
-      "steps": [
-        "Add all ingredients to a shaker.",
-        "If using egg white, dry shake without ice first.",
-        "Add ice and shake well.",
-        "Strain into the glass, over ice if using a rocks glass."
-      ]
+      "category": "complex-classics"
     },
     {
       "id": "negroni",
@@ -303,93 +918,8 @@
         "Add all ingredients to the glass with ice.",
         "Stir gently.",
         "Garnish with the orange peel."
-      ]
-    },
-    {
-      "id": "moscow-mule",
-      "name": "Moscow Mule",
-      "aliases": [
-        "moscow mules",
-        "mule",
-        "mules",
-        "moskow mule",
-        "moscow meal"
       ],
-      "glass": "copper mug or highball glass",
-      "ingredients": [
-        {
-          "amount": "1 1/2 oz",
-          "item": "vodka"
-        },
-        {
-          "amount": "1/2 oz",
-          "item": "fresh lime juice"
-        },
-        {
-          "amount": "4 oz",
-          "item": "ginger beer"
-        }
-      ],
-      "garnish": "lime wedge and a mint sprig",
-      "steps": [
-        "Fill the mug with ice.",
-        "Add the vodka and lime juice.",
-        "Top with ginger beer and stir gently."
-      ]
-    },
-    {
-      "id": "long-island",
-      "name": "Long Island Iced Tea",
-      "aliases": [
-        "long island",
-        "long islands",
-        "long island ice tea",
-        "lit",
-        "l i t",
-        "long island iced teas"
-      ],
-      "glass": "highball glass",
-      "ingredients": [
-        {
-          "amount": "1/2 oz",
-          "item": "vodka"
-        },
-        {
-          "amount": "1/2 oz",
-          "item": "tequila"
-        },
-        {
-          "amount": "1/2 oz",
-          "item": "white rum"
-        },
-        {
-          "amount": "1/2 oz",
-          "item": "gin"
-        },
-        {
-          "amount": "1/2 oz",
-          "item": "triple sec"
-        },
-        {
-          "amount": "3/4 oz",
-          "item": "fresh lemon juice"
-        },
-        {
-          "amount": "1/2 oz",
-          "item": "simple syrup"
-        },
-        {
-          "amount": "top with",
-          "item": "cola"
-        }
-      ],
-      "garnish": "lemon wedge",
-      "steps": [
-        "Add everything except the cola to a shaker with ice.",
-        "Shake briefly.",
-        "Strain into a highball glass filled with ice.",
-        "Top with a splash of cola."
-      ]
+      "category": "complex-classics"
     },
     {
       "id": "paloma",
@@ -423,7 +953,8 @@
         "Fill the glass with ice.",
         "Add the tequila, lime juice, and salt.",
         "Top with grapefruit soda and stir gently."
-      ]
+      ],
+      "category": "complex-classics"
     },
     {
       "id": "mai-tai",
@@ -467,7 +998,8 @@
         "Add all ingredients to a shaker with ice.",
         "Shake well.",
         "Pour into a rocks glass, or strain over fresh crushed ice."
-      ]
+      ],
+      "category": "complex-classics"
     },
     {
       "id": "espresso-martini",
@@ -502,7 +1034,8 @@
         "Add all ingredients to a shaker with ice.",
         "Shake hard to build the foam.",
         "Strain into a chilled cocktail glass."
-      ]
+      ],
+      "category": "complex-classics"
     },
     {
       "id": "aperol-spritz",
@@ -534,7 +1067,8 @@
         "Fill the glass with ice.",
         "Add the Prosecco, then the Aperol.",
         "Top with a splash of soda and stir gently."
-      ]
+      ],
+      "category": "complex-classics"
     },
     {
       "id": "tom-collins",
@@ -568,7 +1102,8 @@
       "steps": [
         "Add the gin, lemon juice, and syrup to the glass with ice.",
         "Top with soda water and stir gently."
-      ]
+      ],
+      "category": "complex-classics"
     },
     {
       "id": "gimlet",
@@ -598,50 +1133,8 @@
         "Add all ingredients to a shaker with ice.",
         "Shake well until chilled.",
         "Strain into a chilled cocktail glass."
-      ]
-    },
-    {
-      "id": "bloody-mary",
-      "name": "Bloody Mary",
-      "aliases": [
-        "bloody marys",
-        "bloody marie",
-        "blood mary",
-        "bloody"
       ],
-      "glass": "highball glass",
-      "ingredients": [
-        {
-          "amount": "1 1/2 oz",
-          "item": "vodka"
-        },
-        {
-          "amount": "3 oz",
-          "item": "tomato juice"
-        },
-        {
-          "amount": "1/2 oz",
-          "item": "fresh lemon juice"
-        },
-        {
-          "amount": "2 dashes",
-          "item": "Worcestershire sauce"
-        },
-        {
-          "amount": "2 dashes",
-          "item": "Tabasco"
-        },
-        {
-          "amount": "pinch",
-          "item": "celery salt, salt, and pepper"
-        }
-      ],
-      "garnish": "celery stalk and a lemon wedge",
-      "steps": [
-        "Add all ingredients to a shaker with ice.",
-        "Roll gently between two tins, or stir, so the tomato doesn't foam.",
-        "Strain into a glass filled with ice."
-      ]
+      "category": "complex-classics"
     },
     {
       "id": "pina-colada",
@@ -674,7 +1167,8 @@
         "Blend all ingredients with ice until smooth.",
         "Pour into the glass.",
         "No blender? Shake hard with ice and strain over crushed ice."
-      ]
+      ],
+      "category": "complex-classics"
     },
     {
       "id": "french-75",
@@ -711,7 +1205,8 @@
         "Shake well.",
         "Strain into the flute.",
         "Top with champagne."
-      ]
+      ],
+      "category": "complex-classics"
     }
   ]
 }

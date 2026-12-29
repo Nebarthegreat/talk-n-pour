@@ -54,10 +54,14 @@
       </div>
     </form>
 
-    <details class="all">
-      <summary>All drinks (<span>20</span>)</summary>
-      <div id="recipeList" class="chips"></div>
-    </details>
+    <section class="menu" aria-label="Drink list">
+      <div class="tabs" role="tablist" aria-label="Drink categories">
+        <button type="button" class="tab" role="tab" id="tab-dive-bar" data-cat="dive-bar" aria-selected="true" aria-controls="recipeList">Dive Bar</button>
+        <button type="button" class="tab" role="tab" id="tab-complex-classics" data-cat="complex-classics" aria-selected="false" aria-controls="recipeList">Complex Classics</button>
+      </div>
+      <p id="menuNote" class="menu-note">Well drinks and dive-bar staples. Tap one to hear it.</p>
+      <div id="recipeList" class="chips drink-grid" role="tabpanel" aria-labelledby="tab-dive-bar"></div>
+    </section>
 
     <footer>
       <p>Prototype. Standard specs in ounces; your house specs may differ.</p>

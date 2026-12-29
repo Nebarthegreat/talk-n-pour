@@ -28,13 +28,49 @@ The same controls are on screen as **Repeat**, **Next**, and **Stop** buttons, p
 
 If it doesn't recognize a drink, it says so and offers the 3 closest drinks as buttons.
 
-Nicknames it knows include marg, OF, cosmo, mule, LIT / long island, my tie (mai tai), and french seventy five. Common mishearings like "mohito", "dakiri", and "expresso martini" also work.
+Nicknames it knows include jack and coke, vodka cran, cape codder, cuba libre, yeager bomb, Irish green tea, 7 and 7, AMF / adios, marg, OF, cosmo, mule, LIT / long island, my tie (mai tai), and french seventy five. Common mishearings like "mohito", "dakiri", and "expresso martini" also work.
 
-## Drinks (20)
+## Drink categories
 
-Margarita, Old Fashioned, Mojito, Cosmopolitan, Manhattan, Martini, Daiquiri, Whiskey Sour, Negroni, Moscow Mule, Long Island Iced Tea, Paloma, Mai Tai, Espresso Martini, Aperol Spritz, Tom Collins, Gimlet, Bloody Mary, Piña Colada, French 75.
+Dive bars are the main market, so the drinks are split into two categories (`category` in `recipes.json`):
 
-Specs are widely accepted IBA-style standards in US ounces (1 oz = 30 ml). House specs vary, so edit `recipes.json` to match yours. Each recipe has a name, aliases, glass, ingredients, garnish, and steps.
+- **Dive Bar** (`dive-bar`): the primary list. It is the default view on load.
+- **Complex Classics** (`complex-classics`): craft and classic cocktails, kept for training and data collection.
+
+The tabs under the drink controls switch the list on screen. Voice and typed requests always search **both** categories, whichever tab is open. When two drinks match equally well, the Dive Bar one wins, and an exact name or alias beats a fuzzy near-match. So "margarita" gets the Dive Bar margarita, and "classic margarita" gets the fresh-lime version. When a drink comes up, the page switches to the tab it belongs to.
+
+### Dive Bar (20, in this order)
+
+1. Whiskey & Coke (jack and coke, jack coke, whiskey coke)
+2. Vodka Cranberry (vodka cran, cape codder)
+3. Rum & Coke (rum coke, cuba libre)
+4. Vodka Soda
+5. Long Island Iced Tea
+6. Margarita (well build: tequila, triple sec, sour mix, salt rim, on the rocks)
+7. Gin & Tonic
+8. Screwdriver
+9. Jäger Bomb (jager bomb, yeager bomb)
+10. Green Tea Shot (Irish green tea)
+11. Lemon Drop Shot
+12. Whiskey Sour (sour mix)
+13. Bloody Mary (Bloody Mary mix)
+14. Moscow Mule
+15. Seven & Seven (7 and 7)
+16. White Russian
+17. Kamikaze
+18. Vegas Bomb
+19. Old Fashioned
+20. AMF (aliases: AMF, adios)
+
+These are well or standard dive-bar builds in ounces.
+
+### Complex Classics (15)
+
+Classic Margarita (fresh lime), Mojito, Cosmopolitan, Manhattan, Martini, Daiquiri, Negroni, Paloma, Mai Tai, Espresso Martini, Aperol Spritz, Tom Collins, Gimlet, Piña Colada, French 75.
+
+Where an older craft recipe overlapped a Dive Bar drink, the Dive Bar build replaced it. That applies to the Old Fashioned, Whiskey Sour, Long Island Iced Tea, Moscow Mule, and Bloody Mary. The margarita is the one overlap kept in both lists, because the fresh-lime shaken version is clearly different from the well sour-mix build. It is listed as "Classic Margarita (fresh lime)".
+
+Specs are in US ounces (1 oz = 30 ml). House specs vary, so edit `recipes.json` to match yours. Each recipe has an id, name, category, aliases, glass, ingredients, optional garnish, and steps.
 
 ## Browser notes
 
@@ -61,7 +97,7 @@ Opening `index.html` directly as a file won't load `recipes.json`. Use a web ser
 - `style.css`: dark, bar-friendly, mobile-first styling with large text
 - `app.js`: mic input, speech output, commands, step mode, screen updates
 - `matcher.js`: drink-name matching (filler-word stripping, aliases, edit distance), command parsing, speech-friendly amounts. Runs in the browser and in Node for tests.
-- `recipes.json`: the 20 seed recipes
+- `recipes.json`: the recipes, with a `category` field (Dive Bar + Complex Classics)
 - `tests/matcher.test.js`: unit tests
 
 ## Next steps

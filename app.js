@@ -12,7 +12,9 @@
     controls: $("controls"), repeat: $("repeatBtn"), next: $("nextBtn"), stop: $("stopBtn"),
     mode: $("modeToggle"), rate: $("rate"), rateVal: $("rateVal"),
     support: $("supportNote"), list: $("recipeList"), typed: $("typedForm"), typedInput: $("typedInput"),
-    live: $("liveRegion")
+    live: $("liveRegion"),
+    menuNote: $("menuNote"),
+    tabs: Array.prototype.slice.call(document.querySelectorAll(".tab"))
   };
 
   var SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
@@ -22,6 +24,7 @@
   var isSecure = window.isSecureContext;
 
   var recipes = [];
+  var activeCategory = "dive-bar"; // Dive Bar is the default view
   var state = {
     listening: false,
     recognition: null,
@@ -56,6 +59,7 @@
   function renderRecipe(recipe, highlight) {
     state.lines = TNP.recipeLines(recipe);
     var html = '<h2 class="r-name">' + esc(recipe.name) + "</h2>";
+    html += '<p class="r-cat">' + esc(recipe.category === "complex-classics" ? "Complex Classics" : "Dive Bar") + "</p>";
     html += '<p class="r-glass"><span>Glass</span> ' + esc(recipe.glass) + "</p>";
     html += '<h3>Ingredients</h3><ul class="r-ings">';
     recipe.ingredients.forEach(function (ing) {
@@ -187,6 +191,8 @@
     if (opts.stepMode) state.stepMode = true;
     els.mode.checked = state.stepMode;
     renderRecipe(recipe);
+    // Show the tab the drink lives in.
+    if (recipe.category && recipe.category !== activeCategory) setCategory(recipe.category);
     speakFrom(0, false);
     announce(recipe.name);
   }
@@ -405,10 +411,29 @@
   });
 
   function renderList() {
-    els.list.innerHTML = recipes.map(function (r) {
-      return '<button type="button" class="chip" data-id="' + esc(r.id) + '">' + esc(r.name) + "</button>";
+    var inCat = recipes.filter(function (r) { return (r.category || "dive-bar") === activeCategory; });
+    els.list.innerHTML = inCat.map(function (r, i) {
+      return '<button type="button" class="chip drink" data-id="' + esc(r.id) + '"><span class="num">' + (i + 1) + "</span>" + esc(r.name) + "</button>";
     }).join("");
+    els.tabs.forEach(function (t) {
+      var on = t.dataset.cat === activeCategory;
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      t.classList.toggle("active", on);
+    });
+    els.list.setAttribute("aria-labelledby", "tab-" + activeCategory);
+    els.menuNote.textContent = activeCategory === "dive-bar"
+      ? "Well drinks and dive-bar staples. Tap one to hear it."
+      : "Craft and classic cocktails, kept for training. Tap one to hear it.";
   }
+
+  function setCategory(cat) {
+    activeCategory = cat;
+    renderList();
+  }
+
+  els.tabs.forEach(function (t) {
+    t.addEventListener("click", function () { setCategory(t.dataset.cat); });
+  });
 
   function supportNotes() {
     var notes = [];
@@ -446,6 +471,7 @@
     handleTranscript: handleTranscript,
     getState: function () { return state; },
     getRecipes: function () { return recipes; },
+    getCategory: function () { return activeCategory; },
     support: { recognition: !!SR, tts: hasTTS, ios: isIOS, secure: isSecure }
   };
 })();

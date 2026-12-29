@@ -223,7 +223,7 @@
       if (i >= items.length) { if (onDone) onDone(); return; }
       var it = items[i++];
       if (i < items.length) preload(items[i].src);
-      speakClip(it.src, it.text, function () { setTimeout(step, 200); });
+      speakClip(it.src, it.text, function () { setTimeout(step, 150); });
     }
     step();
   }
@@ -281,7 +281,7 @@
       }
       // Brief pause between lines for clarity.
       var token = state.speakToken;
-      setTimeout(function () { if (token === state.speakToken) speakFrom(i + 1, false); }, 350);
+      setTimeout(function () { if (token === state.speakToken) speakFrom(i + 1, false); }, 150);
     });
   }
 

@@ -74,7 +74,7 @@ Specs are in US ounces (1 oz = 30 ml). House specs vary, so edit `recipes.json` 
 
 ## Voice
 
-Recipes are read with pre-made audio clips instead of the browser's built-in voice, which sounds robotic. The clips were generated on a computer with **Kokoro-82M**, a free, open-source neural text-to-speech model (Apache-2.0 license, which allows commercial use). The voice is **am_michael**, a warm American male voice, at normal speed. No paid service, account, or API key is involved, and nothing is generated while the app runs. The browser just plays MP3 files.
+Recipes are read with pre-made audio clips instead of the browser's built-in voice, which sounds robotic. The clips were generated on a computer with **Kokoro-82M**, a free, open-source neural text-to-speech model (Apache-2.0 license, which allows commercial use). The voice is **am_onyx**, a deep American male voice, at 1.1x speed. No paid service, account, or API key is involved, and nothing is generated while the app runs. The browser just plays MP3 files.
 
 - `audio/<recipe-id>/<n>.mp3`: one clip per spoken line. `n` starts at 1 and follows the reading order: 1 is the drink name, 2 is the glass, then each ingredient, the garnish if there is one, and then each step. For example, `audio/whiskey-coke/1.mp3` says "Whiskey & Coke."
 - `audio/prompts/`: fixed lines.

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d0b0a">
+  <meta name="description" content="Talk N Pour — hands-free voice bartender. Ask for a drink, hear the recipe.">
+  <title>Talk N Pour</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍸</text></svg>">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Talk <span>N</span> Pour</h1>
+      <p class="tag">Ask for a drink. Hear the recipe.</p>
+    </header>
+
+    <div id="supportNote" class="note" hidden></div>
+
+    <button id="talkBtn" class="talk" type="button" aria-pressed="false">
+      <span class="mic" aria-hidden="true">🎙️</span>
+      <span id="talkLabel">Tap to talk</span>
+    </button>
+    <p class="hint desktop-only">or press <kbd>Space</kbd></p>
+
+    <p id="status" class="status" role="status">Loading recipes…</p>
+
+    <div id="heard" class="heard" hidden>
+      <span class="label">Heard</span>
+      <span id="heardText"></span>
+    </div>
+
+    <section id="suggestions" class="suggestions" hidden></section>
+
+    <article id="recipe" class="recipe" hidden></article>
+
+    <div id="controls" class="controls" hidden>
+      <button id="repeatBtn" type="button">↺ Repeat</button>
+      <button id="nextBtn" type="button">Next ›</button>
+      <button id="stopBtn" type="button">■ Stop</button>
+    </div>
+
+    <div class="settings">
+      <label class="switch"><input id="modeToggle" type="checkbox"> Step-by-step (one line at a time)</label>
+      <label class="rate">Speed <input id="rate" type="range" min="0.7" max="1.3" step="0.05" value="0.95"> <span id="rateVal">0.95×</span></label>
+    </div>
+
+    <form id="typedForm" class="typed" autocomplete="off">
+      <label for="typedInput">Or type a drink or command</label>
+      <div class="typed-row">
+        <input id="typedInput" type="text" placeholder="e.g. old fashioned, repeat, next">
+        <button type="submit">Go</button>
+      </div>
+    </form>
+
+    <details class="all">
+      <summary>All drinks (<span>20</span>)</summary>
+      <div id="recipeList" class="chips"></div>
+    </details>
+
+    <footer>
+      <p>Prototype. Standard specs in ounces; your house specs may differ.</p>
+      <p>Voice commands while it reads: <b>repeat</b>, <b>next</b> / <b>step by step</b>, <b>stop</b>.</p>
+    </footer>
+  </main>
+  <div id="liveRegion" class="sr-only" aria-live="polite"></div>
+
+  <script src="matcher.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,2812 @@
+{
+  "engine": "Kokoro-82M v1.0 (kokoro-onnx)",
+  "engine_license": "Apache-2.0",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "format": "MP3 mono 24 kHz 56 kbps",
+  "naming": "audio/<recipe-id>/<n>.mp3, n starts at 1 and follows the order of the lines the app reads: 1 = drink name, 2 = glass, then ingredients, garnish (if any), then steps.",
+  "recipes": {
+    "whiskey-coke": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Whiskey & Coke.",
+        "spoken": "Whiskey & Coke.",
+        "file": "audio/whiskey-coke/1.mp3",
+        "seconds": 1.19
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: rocks or highball glass.",
+        "spoken": "Glass: rocks or highball glass.",
+        "file": "audio/whiskey-coke/2.mp3",
+        "seconds": 2.12
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "1 1/2 oz whiskey.",
+        "spoken": "one and a half ounces whiskey.",
+        "file": "audio/whiskey-coke/3.mp3",
+        "seconds": 1.87
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "top with Coke.",
+        "spoken": "top with Coke.",
+        "file": "audio/whiskey-coke/4.mp3",
+        "seconds": 1.07
+      },
+      {
+        "n": 5,
+        "kind": "garnish",
+        "text": "Garnish: lime wedge, optional.",
+        "spoken": "Garnish: lime wedge, optional.",
+        "file": "audio/whiskey-coke/5.mp3",
+        "seconds": 2.07
+      },
+      {
+        "n": 6,
+        "kind": "step",
+        "text": "Step 1. Fill the glass with ice.",
+        "spoken": "Step one. Fill the glass with ice.",
+        "file": "audio/whiskey-coke/6.mp3",
+        "seconds": 2.18
+      },
+      {
+        "n": 7,
+        "kind": "step",
+        "text": "Step 2. Add the whiskey.",
+        "spoken": "Step two. Add the whiskey.",
+        "file": "audio/whiskey-coke/7.mp3",
+        "seconds": 1.65
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 3. Top with Coke and stir gently.",
+        "spoken": "Step three. Top with Coke and stir gently.",
+        "file": "audio/whiskey-coke/8.mp3",
+        "seconds": 2.62
+      }
+    ],
+    "vodka-cranberry": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Vodka Cranberry.",
+        "spoken": "Vodka Cranberry.",
+        "file": "audio/vodka-cranberry/1.mp3",
+        "seconds": 1.26
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: highball glass.",
+        "spoken": "Glass: highball glass.",
+        "file": "audio/vodka-cranberry/2.mp3",
+        "seconds": 1.48
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "1 1/2 oz vodka.",
+        "spoken": "one and a half ounces vodka.",
+        "file": "audio/vodka-cranberry/3.mp3",
+        "seconds": 1.93
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "top with cranberry juice.",
+        "spoken": "top with cranberry juice.",
+        "file": "audio/vodka-cranberry/4.mp3",
+        "seconds": 1.6
+      },
+      {
+        "n": 5,
+        "kind": "garnish",
+        "text": "Garnish: lime wedge.",
+        "spoken": "Garnish: lime wedge.",
+        "file": "audio/vodka-cranberry/5.mp3",
+        "seconds": 1.57
+      },
+      {
+        "n": 6,
+        "kind": "step",
+        "text": "Step 1. Fill the glass with ice.",
+        "spoken": "Step one. Fill the glass with ice.",
+        "file": "audio/vodka-cranberry/6.mp3",
+        "seconds": 2.18
+      },
+      {
+        "n": 7,
+        "kind": "step",
+        "text": "Step 2. Add the vodka.",
+        "spoken": "Step two. Add the vodka.",
+        "file": "audio/vodka-cranberry/7.mp3",
+        "seconds": 1.74
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 3. Top with cranberry juice and stir.",
+        "spoken": "Step three. Top with cranberry juice and stir.",
+        "file": "audio/vodka-cranberry/8.mp3",
+        "seconds": 2.91
+      },
+      {
+        "n": 9,
+        "kind": "step",
+        "text": "Step 4. Squeeze in the lime wedge and drop it in.",
+        "spoken": "Step four. Squeeze in the lime wedge and drop it in.",
+        "file": "audio/vodka-cranberry/9.mp3",
+        "seconds": 3.16
+      }
+    ],
+    "rum-coke": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Rum & Coke.",
+        "spoken": "Rum & Coke.",
+        "file": "audio/rum-coke/1.mp3",
+        "seconds": 1.08
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: highball glass.",
+        "spoken": "Glass: highball glass.",
+        "file": "audio/rum-coke/2.mp3",
+        "seconds": 1.48
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "1 1/2 oz rum.",
+        "spoken": "one and a half ounces rum.",
+        "file": "audio/rum-coke/3.mp3",
+        "seconds": 1.77
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "top with Coke.",
+        "spoken": "top with Coke.",
+        "file": "audio/rum-coke/4.mp3",
+        "seconds": 1.07
+      },
+      {
+        "n": 5,
+        "kind": "garnish",
+        "text": "Garnish: lime wedge.",
+        "spoken": "Garnish: lime wedge.",
+        "file": "audio/rum-coke/5.mp3",
+        "seconds": 1.57
+      },
+      {
+        "n": 6,
+        "kind": "step",
+        "text": "Step 1. Fill the glass with ice.",
+        "spoken": "Step one. Fill the glass with ice.",
+        "file": "audio/rum-coke/6.mp3",
+        "seconds": 2.18
+      },
+      {
+        "n": 7,
+        "kind": "step",
+        "text": "Step 2. Add the rum.",
+        "spoken": "Step two. Add the rum.",
+        "file": "audio/rum-coke/7.mp3",
+        "seconds": 1.62
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 3. Top with Coke and stir gently.",
+        "spoken": "Step three. Top with Coke and stir gently.",
+        "file": "audio/rum-coke/8.mp3",
+        "seconds": 2.62
+      },
+      {
+        "n": 9,
+        "kind": "step",
+        "text": "Step 4. Squeeze in the lime wedge and drop it in.",
+        "spoken": "Step four. Squeeze in the lime wedge and drop it in.",
+        "file": "audio/rum-coke/9.mp3",
+        "seconds": 3.16
+      }
+    ],
+    "vodka-soda": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Vodka Soda.",
+        "spoken": "Vodka Soda.",
+        "file": "audio/vodka-soda/1.mp3",
+        "seconds": 1.19
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: highball glass.",
+        "spoken": "Glass: highball glass.",
+        "file": "audio/vodka-soda/2.mp3",
+        "seconds": 1.48
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "1 1/2 oz vodka.",
+        "spoken": "one and a half ounces vodka.",
+        "file": "audio/vodka-soda/3.mp3",
+        "seconds": 1.93
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "top with soda water.",
+        "spoken": "top with soda water.",
+        "file": "audio/vodka-soda/4.mp3",
+        "seconds": 1.39
+      },
+      {
+        "n": 5,
+        "kind": "garnish",
+        "text": "Garnish: lime wedge.",
+        "spoken": "Garnish: lime wedge.",
+        "file": "audio/vodka-soda/5.mp3",
+        "seconds": 1.57
+      },
+      {
+        "n": 6,
+        "kind": "step",
+        "text": "Step 1. Fill the glass with ice.",
+        "spoken": "Step one. Fill the glass with ice.",
+        "file": "audio/vodka-soda/6.mp3",
+        "seconds": 2.18
+      },
+      {
+        "n": 7,
+        "kind": "step",
+        "text": "Step 2. Add the vodka.",
+        "spoken": "Step two. Add the vodka.",
+        "file": "audio/vodka-soda/7.mp3",
+        "seconds": 1.74
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 3. Top with soda water and stir gently.",
+        "spoken": "Step three. Top with soda water and stir gently.",
+        "file": "audio/vodka-soda/8.mp3",
+        "seconds": 3.12
+      },
+      {
+        "n": 9,
+        "kind": "step",
+        "text": "Step 4. Squeeze in the lime wedge and drop it in.",
+        "spoken": "Step four. Squeeze in the lime wedge and drop it in.",
+        "file": "audio/vodka-soda/9.mp3",
+        "seconds": 3.16
+      }
+    ],
+    "long-island": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Long Island Iced Tea.",
+        "spoken": "Long Island Iced Tea.",
+        "file": "audio/long-island/1.mp3",
+        "seconds": 1.53
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: pint or highball glass.",
+        "spoken": "Glass: pint or highball glass.",
+        "file": "audio/long-island/2.mp3",
+        "seconds": 1.99
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "1/2 oz vodka.",
+        "spoken": "half an ounce vodka.",
+        "file": "audio/long-island/3.mp3",
+        "seconds": 1.47
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "1/2 oz gin.",
+        "spoken": "half an ounce gin.",
+        "file": "audio/long-island/4.mp3",
+        "seconds": 1.27
+      },
+      {
+        "n": 5,
+        "kind": "ingredient",
+        "text": "1/2 oz white rum.",
+        "spoken": "half an ounce white rum.",
+        "file": "audio/long-island/5.mp3",
+        "seconds": 1.63
+      },
+      {
+        "n": 6,
+        "kind": "ingredient",
+        "text": "1/2 oz tequila.",
+        "spoken": "half an ounce tequila.",
+        "file": "audio/long-island/6.mp3",
+        "seconds": 1.44
+      },
+      {
+        "n": 7,
+        "kind": "ingredient",
+        "text": "1/2 oz triple sec.",
+        "spoken": "half an ounce triple sec.",
+        "file": "audio/long-island/7.mp3",
+        "seconds": 1.59
+      },
+      {
+        "n": 8,
+        "kind": "ingredient",
+        "text": "1 oz sour mix.",
+        "spoken": "one ounce sour mix.",
+        "file": "audio/long-island/8.mp3",
+        "seconds": 1.48
+      },
+      {
+        "n": 9,
+        "kind": "ingredient",
+        "text": "a splash of Coke.",
+        "spoken": "a splash of Coke.",
+        "file": "audio/long-island/9.mp3",
+        "seconds": 1.27
+      },
+      {
+        "n": 10,
+        "kind": "garnish",
+        "text": "Garnish: lemon wedge.",
+        "spoken": "Garnish: lemon wedge.",
+        "file": "audio/long-island/10.mp3",
+        "seconds": 1.67
+      },
+      {
+        "n": 11,
+        "kind": "step",
+        "text": "Step 1. Fill the glass with ice.",
+        "spoken": "Step one. Fill the glass with ice.",
+        "file": "audio/long-island/11.mp3",
+        "seconds": 2.18
+      },
+      {
+        "n": 12,
+        "kind": "step",
+        "text": "Step 2. Add the vodka, gin, rum, tequila, and triple sec.",
+        "spoken": "Step two. Add the vodka, gin, rum, tequila, and triple sec.",
+        "file": "audio/long-island/12.mp3",
+        "seconds": 4.16
+      },
+      {
+        "n": 13,
+        "kind": "step",
+        "text": "Step 3. Add the sour mix.",
+        "spoken": "Step three. Add the sour mix.",
+        "file": "audio/long-island/13.mp3",
+        "seconds": 1.98
+      },
+      {
+        "n": 14,
+        "kind": "step",
+        "text": "Step 4. Top with a splash of Coke and stir.",
+        "spoken": "Step four. Top with a splash of Coke and stir.",
+        "file": "audio/long-island/14.mp3",
+        "seconds": 2.84
+      }
+    ],
+    "margarita": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Margarita.",
+        "spoken": "Margarita.",
+        "file": "audio/margarita/1.mp3",
+        "seconds": 0.95
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: rocks glass.",
+        "spoken": "Glass: rocks glass.",
+        "file": "audio/margarita/2.mp3",
+        "seconds": 1.44
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "1 1/2 oz tequila.",
+        "spoken": "one and a half ounces tequila.",
+        "file": "audio/margarita/3.mp3",
+        "seconds": 1.88
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "1/2 oz triple sec.",
+        "spoken": "half an ounce triple sec.",
+        "file": "audio/margarita/4.mp3",
+        "seconds": 1.59
+      },
+      {
+        "n": 5,
+        "kind": "ingredient",
+        "text": "2 oz sour mix.",
+        "spoken": "two ounces sour mix.",
+        "file": "audio/margarita/5.mp3",
+        "seconds": 1.5
+      },
+      {
+        "n": 6,
+        "kind": "garnish",
+        "text": "Garnish: salt rim and a lime wedge.",
+        "spoken": "Garnish: salt rim and a lime wedge.",
+        "file": "audio/margarita/6.mp3",
+        "seconds": 2.5
+      },
+      {
+        "n": 7,
+        "kind": "step",
+        "text": "Step 1. Salt the rim of the glass.",
+        "spoken": "Step one. Salt the rim of the glass.",
+        "file": "audio/margarita/7.mp3",
+        "seconds": 2.37
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 2. Fill the glass with ice.",
+        "spoken": "Step two. Fill the glass with ice.",
+        "file": "audio/margarita/8.mp3",
+        "seconds": 2.2
+      },
+      {
+        "n": 9,
+        "kind": "step",
+        "text": "Step 3. Add the tequila, triple sec, and sour mix, and stir.",
+        "spoken": "Step three. Add the tequila, triple sec, and sour mix, and stir.",
+        "file": "audio/margarita/9.mp3",
+        "seconds": 4.32
+      },
+      {
+        "n": 10,
+        "kind": "step",
+        "text": "Step 4. Garnish with the lime wedge.",
+        "spoken": "Step four. Garnish with the lime wedge.",
+        "file": "audio/margarita/10.mp3",
+        "seconds": 2.52
+      }
+    ],
+    "gin-tonic": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Gin & Tonic.",
+        "spoken": "Gin & Tonic.",
+        "file": "audio/gin-tonic/1.mp3",
+        "seconds": 1.2
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: highball glass.",
+        "spoken": "Glass: highball glass.",
+        "file": "audio/gin-tonic/2.mp3",
+        "seconds": 1.48
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "1 1/2 oz gin.",
+        "spoken": "one and a half ounces gin.",
+        "file": "audio/gin-tonic/3.mp3",
+        "seconds": 1.8
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "top with tonic water.",
+        "spoken": "top with tonic water.",
+        "file": "audio/gin-tonic/4.mp3",
+        "seconds": 1.43
+      },
+      {
+        "n": 5,
+        "kind": "garnish",
+        "text": "Garnish: lime wedge.",
+        "spoken": "Garnish: lime wedge.",
+        "file": "audio/gin-tonic/5.mp3",
+        "seconds": 1.57
+      },
+      {
+        "n": 6,
+        "kind": "step",
+        "text": "Step 1. Fill the glass with ice.",
+        "spoken": "Step one. Fill the glass with ice.",
+        "file": "audio/gin-tonic/6.mp3",
+        "seconds": 2.18
+      },
+      {
+        "n": 7,
+        "kind": "step",
+        "text": "Step 2. Add the gin.",
+        "spoken": "Step two. Add the gin.",
+        "file": "audio/gin-tonic/7.mp3",
+        "seconds": 1.64
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 3. Top with tonic water and stir gently.",
+        "spoken": "Step three. Top with tonic water and stir gently.",
+        "file": "audio/gin-tonic/8.mp3",
+        "seconds": 3.12
+      },
+      {
+        "n": 9,
+        "kind": "step",
+        "text": "Step 4. Squeeze in the lime wedge and drop it in.",
+        "spoken": "Step four. Squeeze in the lime wedge and drop it in.",
+        "file": "audio/gin-tonic/9.mp3",
+        "seconds": 3.16
+      }
+    ],
+    "screwdriver": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Screwdriver.",
+        "spoken": "Screwdriver.",
+        "file": "audio/screwdriver/1.mp3",
+        "seconds": 0.99
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: highball glass.",
+        "spoken": "Glass: highball glass.",
+        "file": "audio/screwdriver/2.mp3",
+        "seconds": 1.48
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "1 1/2 oz vodka.",
+        "spoken": "one and a half ounces vodka.",
+        "file": "audio/screwdriver/3.mp3",
+        "seconds": 1.93
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "top with orange juice.",
+        "spoken": "top with orange juice.",
+        "file": "audio/screwdriver/4.mp3",
+        "seconds": 1.56
+      },
+      {
+        "n": 5,
+        "kind": "garnish",
+        "text": "Garnish: orange slice, optional.",
+        "spoken": "Garnish: orange slice, optional.",
+        "file": "audio/screwdriver/5.mp3",
+        "seconds": 2.17
+      },
+      {
+        "n": 6,
+        "kind": "step",
+        "text": "Step 1. Fill the glass with ice.",
+        "spoken": "Step one. Fill the glass with ice.",
+        "file": "audio/screwdriver/6.mp3",
+        "seconds": 2.18
+      },
+      {
+        "n": 7,
+        "kind": "step",
+        "text": "Step 2. Add the vodka.",
+        "spoken": "Step two. Add the vodka.",
+        "file": "audio/screwdriver/7.mp3",
+        "seconds": 1.74
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 3. Top with orange juice and stir.",
+        "spoken": "Step three. Top with orange juice and stir.",
+        "file": "audio/screwdriver/8.mp3",
+        "seconds": 2.86
+      }
+    ],
+    "jager-bomb": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Jäger Bomb.",
+        "spoken": "Jäger Bomb.",
+        "file": "audio/jager-bomb/1.mp3",
+        "seconds": 1.11,
+        "tts_text": "Yager Bomb."
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: shot glass dropped into a pint glass.",
+        "spoken": "Glass: shot glass dropped into a pint glass.",
+        "file": "audio/jager-bomb/2.mp3",
+        "seconds": 2.87
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "1 1/2 oz Jägermeister, in a shot glass.",
+        "spoken": "one and a half ounces Jägermeister, in a shot glass.",
+        "file": "audio/jager-bomb/3.mp3",
+        "seconds": 3.5
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "about 4 oz Red Bull, in a pint glass.",
+        "spoken": "about four ounces Red Bull, in a pint glass.",
+        "file": "audio/jager-bomb/4.mp3",
+        "seconds": 3.0
+      },
+      {
+        "n": 5,
+        "kind": "step",
+        "text": "Step 1. Pour about 4 ounces of Red Bull into the pint glass.",
+        "spoken": "Step one. Pour about four ounces of Red Bull into the pint glass.",
+        "file": "audio/jager-bomb/5.mp3",
+        "seconds": 4.33
+      },
+      {
+        "n": 6,
+        "kind": "step",
+        "text": "Step 2. Pour the Jägermeister into the shot glass.",
+        "spoken": "Step two. Pour the Jägermeister into the shot glass.",
+        "file": "audio/jager-bomb/6.mp3",
+        "seconds": 3.37
+      },
+      {
+        "n": 7,
+        "kind": "step",
+        "text": "Step 3. Drop the shot into the Red Bull.",
+        "spoken": "Step three. Drop the shot into the Red Bull.",
+        "file": "audio/jager-bomb/7.mp3",
+        "seconds": 2.71
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 4. Drink it right away.",
+        "spoken": "Step four. Drink it right away.",
+        "file": "audio/jager-bomb/8.mp3",
+        "seconds": 1.98
+      }
+    ],
+    "green-tea-shot": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Green Tea Shot.",
+        "spoken": "Green Tea Shot.",
+        "file": "audio/green-tea-shot/1.mp3",
+        "seconds": 1.21
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: shot glass.",
+        "spoken": "Glass: shot glass.",
+        "file": "audio/green-tea-shot/2.mp3",
+        "seconds": 1.39
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "1/2 oz Jameson.",
+        "spoken": "half an ounce Jameson.",
+        "file": "audio/green-tea-shot/3.mp3",
+        "seconds": 1.45
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "1/2 oz peach schnapps.",
+        "spoken": "half an ounce peach schnapps.",
+        "file": "audio/green-tea-shot/4.mp3",
+        "seconds": 1.7
+      },
+      {
+        "n": 5,
+        "kind": "ingredient",
+        "text": "1/2 oz sour mix.",
+        "spoken": "half an ounce sour mix.",
+        "file": "audio/green-tea-shot/5.mp3",
+        "seconds": 1.55
+      },
+      {
+        "n": 6,
+        "kind": "ingredient",
+        "text": "a splash of Sprite.",
+        "spoken": "a splash of Sprite.",
+        "file": "audio/green-tea-shot/6.mp3",
+        "seconds": 1.34
+      },
+      {
+        "n": 7,
+        "kind": "step",
+        "text": "Step 1. Add the Jameson, peach schnapps, and sour mix to a shaker with ice.",
+        "spoken": "Step one. Add the Jameson, peach schnapps, and sour mix to a shaker with ice.",
+        "file": "audio/green-tea-shot/7.mp3",
+        "seconds": 5.25
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 2. Shake well.",
+        "spoken": "Step two. Shake well.",
+        "file": "audio/green-tea-shot/8.mp3",
+        "seconds": 1.43
+      },
+      {
+        "n": 9,
+        "kind": "step",
+        "text": "Step 3. Strain into the shot glass.",
+        "spoken": "Step three. Strain into the shot glass.",
+        "file": "audio/green-tea-shot/9.mp3",
+        "seconds": 2.43
+      },
+      {
+        "n": 10,
+        "kind": "step",
+        "text": "Step 4. Top with a splash of Sprite.",
+        "spoken": "Step four. Top with a splash of Sprite.",
+        "file": "audio/green-tea-shot/10.mp3",
+        "seconds": 2.41
+      }
+    ],
+    "lemon-drop-shot": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Lemon Drop Shot.",
+        "spoken": "Lemon Drop Shot.",
+        "file": "audio/lemon-drop-shot/1.mp3",
+        "seconds": 1.28
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: shot glass.",
+        "spoken": "Glass: shot glass.",
+        "file": "audio/lemon-drop-shot/2.mp3",
+        "seconds": 1.39
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "1 oz citrus vodka.",
+        "spoken": "one ounce citrus vodka.",
+        "file": "audio/lemon-drop-shot/3.mp3",
+        "seconds": 1.65
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "1/2 oz triple sec.",
+        "spoken": "half an ounce triple sec.",
+        "file": "audio/lemon-drop-shot/4.mp3",
+        "seconds": 1.59
+      },
+      {
+        "n": 5,
+        "kind": "ingredient",
+        "text": "1/2 oz sour mix.",
+        "spoken": "half an ounce sour mix.",
+        "file": "audio/lemon-drop-shot/5.mp3",
+        "seconds": 1.55
+      },
+      {
+        "n": 6,
+        "kind": "garnish",
+        "text": "Garnish: sugar rim.",
+        "spoken": "Garnish: sugar rim.",
+        "file": "audio/lemon-drop-shot/6.mp3",
+        "seconds": 1.44
+      },
+      {
+        "n": 7,
+        "kind": "step",
+        "text": "Step 1. Rim the shot glass with sugar.",
+        "spoken": "Step one. Rim the shot glass with sugar.",
+        "file": "audio/lemon-drop-shot/7.mp3",
+        "seconds": 2.66
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 2. Add all ingredients to a shaker with ice.",
+        "spoken": "Step two. Add all ingredients to a shaker with ice.",
+        "file": "audio/lemon-drop-shot/8.mp3",
+        "seconds": 3.52
+      },
+      {
+        "n": 9,
+        "kind": "step",
+        "text": "Step 3. Shake well.",
+        "spoken": "Step three. Shake well.",
+        "file": "audio/lemon-drop-shot/9.mp3",
+        "seconds": 1.47
+      },
+      {
+        "n": 10,
+        "kind": "step",
+        "text": "Step 4. Strain into the shot glass.",
+        "spoken": "Step four. Strain into the shot glass.",
+        "file": "audio/lemon-drop-shot/10.mp3",
+        "seconds": 2.49
+      }
+    ],
+    "whiskey-sour": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Whiskey Sour.",
+        "spoken": "Whiskey Sour.",
+        "file": "audio/whiskey-sour/1.mp3",
+        "seconds": 1.13
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: rocks glass.",
+        "spoken": "Glass: rocks glass.",
+        "file": "audio/whiskey-sour/2.mp3",
+        "seconds": 1.44
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "2 oz whiskey.",
+        "spoken": "two ounces whiskey.",
+        "file": "audio/whiskey-sour/3.mp3",
+        "seconds": 1.33
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "1 oz sour mix, or 3/4 oz lemon juice plus 3/4 oz simple syrup.",
+        "spoken": "one ounce sour mix, or three quarters of an ounce lemon juice plus three quarters of an ounce simple syrup.",
+        "file": "audio/whiskey-sour/4.mp3",
+        "seconds": 7.0
+      },
+      {
+        "n": 5,
+        "kind": "garnish",
+        "text": "Garnish: cherry and an orange slice, optional.",
+        "spoken": "Garnish: cherry and an orange slice, optional.",
+        "file": "audio/whiskey-sour/5.mp3",
+        "seconds": 2.92
+      },
+      {
+        "n": 6,
+        "kind": "step",
+        "text": "Step 1. Fill the glass with ice.",
+        "spoken": "Step one. Fill the glass with ice.",
+        "file": "audio/whiskey-sour/6.mp3",
+        "seconds": 2.18
+      },
+      {
+        "n": 7,
+        "kind": "step",
+        "text": "Step 2. Add the whiskey and sour mix.",
+        "spoken": "Step two. Add the whiskey and sour mix.",
+        "file": "audio/whiskey-sour/7.mp3",
+        "seconds": 2.51
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 3. Stir well.",
+        "spoken": "Step three. Stir well.",
+        "file": "audio/whiskey-sour/8.mp3",
+        "seconds": 1.45
+      }
+    ],
+    "bloody-mary": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Bloody Mary.",
+        "spoken": "Bloody Mary.",
+        "file": "audio/bloody-mary/1.mp3",
+        "seconds": 0.99
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: pint or highball glass.",
+        "spoken": "Glass: pint or highball glass.",
+        "file": "audio/bloody-mary/2.mp3",
+        "seconds": 1.99
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "1 1/2 oz vodka.",
+        "spoken": "one and a half ounces vodka.",
+        "file": "audio/bloody-mary/3.mp3",
+        "seconds": 1.93
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "4 oz Bloody Mary mix.",
+        "spoken": "four ounces Bloody Mary mix.",
+        "file": "audio/bloody-mary/4.mp3",
+        "seconds": 1.94
+      },
+      {
+        "n": 5,
+        "kind": "garnish",
+        "text": "Garnish: celery stalk and a lime wedge.",
+        "spoken": "Garnish: celery stalk and a lime wedge.",
+        "file": "audio/bloody-mary/5.mp3",
+        "seconds": 2.79
+      },
+      {
+        "n": 6,
+        "kind": "step",
+        "text": "Step 1. Fill the glass with ice.",
+        "spoken": "Step one. Fill the glass with ice.",
+        "file": "audio/bloody-mary/6.mp3",
+        "seconds": 2.18
+      },
+      {
+        "n": 7,
+        "kind": "step",
+        "text": "Step 2. Add the vodka and Bloody Mary mix.",
+        "spoken": "Step two. Add the vodka and Bloody Mary mix.",
+        "file": "audio/bloody-mary/7.mp3",
+        "seconds": 3.07
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 3. Stir gently.",
+        "spoken": "Step three. Stir gently.",
+        "file": "audio/bloody-mary/8.mp3",
+        "seconds": 1.66
+      },
+      {
+        "n": 9,
+        "kind": "step",
+        "text": "Step 4. Garnish with celery and lime.",
+        "spoken": "Step four. Garnish with celery and lime.",
+        "file": "audio/bloody-mary/9.mp3",
+        "seconds": 2.61
+      }
+    ],
+    "moscow-mule": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Moscow Mule.",
+        "spoken": "Moscow Mule.",
+        "file": "audio/moscow-mule/1.mp3",
+        "seconds": 1.1
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: copper mug or rocks glass.",
+        "spoken": "Glass: copper mug or rocks glass.",
+        "file": "audio/moscow-mule/2.mp3",
+        "seconds": 2.27
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "1 1/2 oz vodka.",
+        "spoken": "one and a half ounces vodka.",
+        "file": "audio/moscow-mule/3.mp3",
+        "seconds": 1.93
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "1/2 oz lime juice.",
+        "spoken": "half an ounce lime juice.",
+        "file": "audio/moscow-mule/4.mp3",
+        "seconds": 1.74
+      },
+      {
+        "n": 5,
+        "kind": "ingredient",
+        "text": "top with ginger beer.",
+        "spoken": "top with ginger beer.",
+        "file": "audio/moscow-mule/5.mp3",
+        "seconds": 1.4
+      },
+      {
+        "n": 6,
+        "kind": "garnish",
+        "text": "Garnish: lime wedge.",
+        "spoken": "Garnish: lime wedge.",
+        "file": "audio/moscow-mule/6.mp3",
+        "seconds": 1.57
+      },
+      {
+        "n": 7,
+        "kind": "step",
+        "text": "Step 1. Fill the mug with ice.",
+        "spoken": "Step one. Fill the mug with ice.",
+        "file": "audio/moscow-mule/7.mp3",
+        "seconds": 2.19
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 2. Add the vodka and lime juice.",
+        "spoken": "Step two. Add the vodka and lime juice.",
+        "file": "audio/moscow-mule/8.mp3",
+        "seconds": 2.75
+      },
+      {
+        "n": 9,
+        "kind": "step",
+        "text": "Step 3. Top with ginger beer and stir gently.",
+        "spoken": "Step three. Top with ginger beer and stir gently.",
+        "file": "audio/moscow-mule/9.mp3",
+        "seconds": 3.16
+      }
+    ],
+    "seven-seven": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Seven & Seven.",
+        "spoken": "Seven & Seven.",
+        "file": "audio/seven-seven/1.mp3",
+        "seconds": 1.16
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: highball glass.",
+        "spoken": "Glass: highball glass.",
+        "file": "audio/seven-seven/2.mp3",
+        "seconds": 1.48
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "1 1/2 oz Seagram's 7.",
+        "spoken": "one and a half ounces Seagram's seven.",
+        "file": "audio/seven-seven/3.mp3",
+        "seconds": 2.27
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "top with 7UP.",
+        "spoken": "top with 7UP.",
+        "file": "audio/seven-seven/4.mp3",
+        "seconds": 1.24
+      },
+      {
+        "n": 5,
+        "kind": "garnish",
+        "text": "Garnish: lemon or lime wedge, optional.",
+        "spoken": "Garnish: lemon or lime wedge, optional.",
+        "file": "audio/seven-seven/5.mp3",
+        "seconds": 2.75
+      },
+      {
+        "n": 6,
+        "kind": "step",
+        "text": "Step 1. Fill the glass with ice.",
+        "spoken": "Step one. Fill the glass with ice.",
+        "file": "audio/seven-seven/6.mp3",
+        "seconds": 2.18
+      },
+      {
+        "n": 7,
+        "kind": "step",
+        "text": "Step 2. Add the Seagram's 7.",
+        "spoken": "Step two. Add the Seagram's seven.",
+        "file": "audio/seven-seven/7.mp3",
+        "seconds": 2.18
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 3. Top with 7UP and stir gently.",
+        "spoken": "Step three. Top with 7UP and stir gently.",
+        "file": "audio/seven-seven/8.mp3",
+        "seconds": 2.89
+      }
+    ],
+    "white-russian": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "White Russian.",
+        "spoken": "White Russian.",
+        "file": "audio/white-russian/1.mp3",
+        "seconds": 0.99
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: rocks glass.",
+        "spoken": "Glass: rocks glass.",
+        "file": "audio/white-russian/2.mp3",
+        "seconds": 1.44
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "1 1/2 oz vodka.",
+        "spoken": "one and a half ounces vodka.",
+        "file": "audio/white-russian/3.mp3",
+        "seconds": 1.93
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "3/4 oz Kahlúa.",
+        "spoken": "three quarters of an ounce Kahlúa.",
+        "file": "audio/white-russian/4.mp3",
+        "seconds": 2.04
+      },
+      {
+        "n": 5,
+        "kind": "ingredient",
+        "text": "1 oz cream.",
+        "spoken": "one ounce cream.",
+        "file": "audio/white-russian/5.mp3",
+        "seconds": 1.21
+      },
+      {
+        "n": 6,
+        "kind": "step",
+        "text": "Step 1. Fill the glass with ice.",
+        "spoken": "Step one. Fill the glass with ice.",
+        "file": "audio/white-russian/6.mp3",
+        "seconds": 2.18
+      },
+      {
+        "n": 7,
+        "kind": "step",
+        "text": "Step 2. Add the vodka and Kahlúa.",
+        "spoken": "Step two. Add the vodka and Kahlúa.",
+        "file": "audio/white-russian/7.mp3",
+        "seconds": 2.44
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 3. Float the cream on top, or stir it in.",
+        "spoken": "Step three. Float the cream on top, or stir it in.",
+        "file": "audio/white-russian/8.mp3",
+        "seconds": 3.2
+      }
+    ],
+    "kamikaze": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Kamikaze.",
+        "spoken": "Kamikaze.",
+        "file": "audio/kamikaze/1.mp3",
+        "seconds": 1.0
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: shot glass or rocks glass.",
+        "spoken": "Glass: shot glass or rocks glass.",
+        "file": "audio/kamikaze/2.mp3",
+        "seconds": 2.39
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "1 oz vodka.",
+        "spoken": "one ounce vodka.",
+        "file": "audio/kamikaze/3.mp3",
+        "seconds": 1.39
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "1/2 oz triple sec.",
+        "spoken": "half an ounce triple sec.",
+        "file": "audio/kamikaze/4.mp3",
+        "seconds": 1.59
+      },
+      {
+        "n": 5,
+        "kind": "ingredient",
+        "text": "1/2 oz lime juice.",
+        "spoken": "half an ounce lime juice.",
+        "file": "audio/kamikaze/5.mp3",
+        "seconds": 1.74
+      },
+      {
+        "n": 6,
+        "kind": "garnish",
+        "text": "Garnish: lime wedge, optional.",
+        "spoken": "Garnish: lime wedge, optional.",
+        "file": "audio/kamikaze/6.mp3",
+        "seconds": 2.07
+      },
+      {
+        "n": 7,
+        "kind": "step",
+        "text": "Step 1. Add all ingredients to a shaker with ice.",
+        "spoken": "Step one. Add all ingredients to a shaker with ice.",
+        "file": "audio/kamikaze/7.mp3",
+        "seconds": 3.48
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 2. Shake well.",
+        "spoken": "Step two. Shake well.",
+        "file": "audio/kamikaze/8.mp3",
+        "seconds": 1.43
+      },
+      {
+        "n": 9,
+        "kind": "step",
+        "text": "Step 3. Strain into the shot glass, or into a rocks glass over ice.",
+        "spoken": "Step three. Strain into the shot glass, or into a rocks glass over ice.",
+        "file": "audio/kamikaze/9.mp3",
+        "seconds": 4.76
+      }
+    ],
+    "vegas-bomb": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Vegas Bomb.",
+        "spoken": "Vegas Bomb.",
+        "file": "audio/vegas-bomb/1.mp3",
+        "seconds": 1.07
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: shot glass dropped into a pint glass.",
+        "spoken": "Glass: shot glass dropped into a pint glass.",
+        "file": "audio/vegas-bomb/2.mp3",
+        "seconds": 2.87
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "1/2 oz Crown Royal.",
+        "spoken": "half an ounce Crown Royal.",
+        "file": "audio/vegas-bomb/3.mp3",
+        "seconds": 1.65
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "1/2 oz peach schnapps.",
+        "spoken": "half an ounce peach schnapps.",
+        "file": "audio/vegas-bomb/4.mp3",
+        "seconds": 1.7
+      },
+      {
+        "n": 5,
+        "kind": "ingredient",
+        "text": "1/2 oz cranberry juice.",
+        "spoken": "half an ounce cranberry juice.",
+        "file": "audio/vegas-bomb/5.mp3",
+        "seconds": 1.84
+      },
+      {
+        "n": 6,
+        "kind": "ingredient",
+        "text": "about 4 oz Red Bull, in a pint glass.",
+        "spoken": "about four ounces Red Bull, in a pint glass.",
+        "file": "audio/vegas-bomb/6.mp3",
+        "seconds": 3.0
+      },
+      {
+        "n": 7,
+        "kind": "step",
+        "text": "Step 1. Pour about 4 ounces of Red Bull into the pint glass.",
+        "spoken": "Step one. Pour about four ounces of Red Bull into the pint glass.",
+        "file": "audio/vegas-bomb/7.mp3",
+        "seconds": 4.33
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 2. Add the Crown Royal, peach schnapps, and cranberry to a shot glass.",
+        "spoken": "Step two. Add the Crown Royal, peach schnapps, and cranberry to a shot glass.",
+        "file": "audio/vegas-bomb/8.mp3",
+        "seconds": 5.06
+      },
+      {
+        "n": 9,
+        "kind": "step",
+        "text": "Step 3. Drop the shot into the Red Bull.",
+        "spoken": "Step three. Drop the shot into the Red Bull.",
+        "file": "audio/vegas-bomb/9.mp3",
+        "seconds": 2.71
+      },
+      {
+        "n": 10,
+        "kind": "step",
+        "text": "Step 4. Drink it right away.",
+        "spoken": "Step four. Drink it right away.",
+        "file": "audio/vegas-bomb/10.mp3",
+        "seconds": 1.98
+      }
+    ],
+    "old-fashioned": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Old Fashioned.",
+        "spoken": "Old Fashioned.",
+        "file": "audio/old-fashioned/1.mp3",
+        "seconds": 1.1
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: rocks glass.",
+        "spoken": "Glass: rocks glass.",
+        "file": "audio/old-fashioned/2.mp3",
+        "seconds": 1.44
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "2 oz whiskey.",
+        "spoken": "two ounces whiskey.",
+        "file": "audio/old-fashioned/3.mp3",
+        "seconds": 1.33
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "1/4 oz simple syrup, or one sugar cube.",
+        "spoken": "a quarter of an ounce simple syrup, or one sugar cube.",
+        "file": "audio/old-fashioned/4.mp3",
+        "seconds": 3.6
+      },
+      {
+        "n": 5,
+        "kind": "ingredient",
+        "text": "2 dashes Angostura bitters.",
+        "spoken": "two dashes Angostura bitters.",
+        "file": "audio/old-fashioned/5.mp3",
+        "seconds": 2.0
+      },
+      {
+        "n": 6,
+        "kind": "garnish",
+        "text": "Garnish: orange peel.",
+        "spoken": "Garnish: orange peel.",
+        "file": "audio/old-fashioned/6.mp3",
+        "seconds": 1.59
+      },
+      {
+        "n": 7,
+        "kind": "step",
+        "text": "Step 1. Add the sugar and bitters to the glass and stir to dissolve.",
+        "spoken": "Step one. Add the sugar and bitters to the glass and stir to dissolve.",
+        "file": "audio/old-fashioned/7.mp3",
+        "seconds": 4.43
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 2. Add the whiskey and ice.",
+        "spoken": "Step two. Add the whiskey and ice.",
+        "file": "audio/old-fashioned/8.mp3",
+        "seconds": 2.11
+      },
+      {
+        "n": 9,
+        "kind": "step",
+        "text": "Step 3. Stir until chilled.",
+        "spoken": "Step three. Stir until chilled.",
+        "file": "audio/old-fashioned/9.mp3",
+        "seconds": 2.07
+      },
+      {
+        "n": 10,
+        "kind": "step",
+        "text": "Step 4. Garnish with the orange peel.",
+        "spoken": "Step four. Garnish with the orange peel.",
+        "file": "audio/old-fashioned/10.mp3",
+        "seconds": 2.59
+      }
+    ],
+    "amf": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "AMF.",
+        "spoken": "AMF.",
+        "file": "audio/amf/1.mp3",
+        "seconds": 0.63
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: pint or highball glass.",
+        "spoken": "Glass: pint or highball glass.",
+        "file": "audio/amf/2.mp3",
+        "seconds": 1.99
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "1/2 oz vodka.",
+        "spoken": "half an ounce vodka.",
+        "file": "audio/amf/3.mp3",
+        "seconds": 1.47
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "1/2 oz gin.",
+        "spoken": "half an ounce gin.",
+        "file": "audio/amf/4.mp3",
+        "seconds": 1.27
+      },
+      {
+        "n": 5,
+        "kind": "ingredient",
+        "text": "1/2 oz rum.",
+        "spoken": "half an ounce rum.",
+        "file": "audio/amf/5.mp3",
+        "seconds": 1.29
+      },
+      {
+        "n": 6,
+        "kind": "ingredient",
+        "text": "1/2 oz tequila.",
+        "spoken": "half an ounce tequila.",
+        "file": "audio/amf/6.mp3",
+        "seconds": 1.44
+      },
+      {
+        "n": 7,
+        "kind": "ingredient",
+        "text": "1/2 oz blue curaçao.",
+        "spoken": "half an ounce blue curaçao.",
+        "file": "audio/amf/7.mp3",
+        "seconds": 1.87
+      },
+      {
+        "n": 8,
+        "kind": "ingredient",
+        "text": "2 oz sour mix.",
+        "spoken": "two ounces sour mix.",
+        "file": "audio/amf/8.mp3",
+        "seconds": 1.5
+      },
+      {
+        "n": 9,
+        "kind": "ingredient",
+        "text": "top with Sprite.",
+        "spoken": "top with Sprite.",
+        "file": "audio/amf/9.mp3",
+        "seconds": 1.19
+      },
+      {
+        "n": 10,
+        "kind": "garnish",
+        "text": "Garnish: lemon wedge, optional.",
+        "spoken": "Garnish: lemon wedge, optional.",
+        "file": "audio/amf/10.mp3",
+        "seconds": 2.17
+      },
+      {
+        "n": 11,
+        "kind": "step",
+        "text": "Step 1. Fill the glass with ice.",
+        "spoken": "Step one. Fill the glass with ice.",
+        "file": "audio/amf/11.mp3",
+        "seconds": 2.18
+      },
+      {
+        "n": 12,
+        "kind": "step",
+        "text": "Step 2. Add the vodka, gin, rum, tequila, and blue curaçao.",
+        "spoken": "Step two. Add the vodka, gin, rum, tequila, and blue curaçao.",
+        "file": "audio/amf/12.mp3",
+        "seconds": 4.46
+      },
+      {
+        "n": 13,
+        "kind": "step",
+        "text": "Step 3. Add the sour mix.",
+        "spoken": "Step three. Add the sour mix.",
+        "file": "audio/amf/13.mp3",
+        "seconds": 1.98
+      },
+      {
+        "n": 14,
+        "kind": "step",
+        "text": "Step 4. Top with Sprite and stir gently.",
+        "spoken": "Step four. Top with Sprite and stir gently.",
+        "file": "audio/amf/14.mp3",
+        "seconds": 2.72
+      }
+    ],
+    "classic-margarita": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Classic Margarita (fresh lime).",
+        "spoken": "Classic Margarita (fresh lime).",
+        "file": "audio/classic-margarita/1.mp3",
+        "seconds": 2.17
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: rocks glass or margarita glass.",
+        "spoken": "Glass: rocks glass or margarita glass.",
+        "file": "audio/classic-margarita/2.mp3",
+        "seconds": 2.81
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "1 1/2 oz tequila.",
+        "spoken": "one and a half ounces tequila.",
+        "file": "audio/classic-margarita/3.mp3",
+        "seconds": 1.88
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "3/4 oz triple sec or Cointreau.",
+        "spoken": "three quarters of an ounce triple sec or Cointreau.",
+        "file": "audio/classic-margarita/4.mp3",
+        "seconds": 2.92
+      },
+      {
+        "n": 5,
+        "kind": "ingredient",
+        "text": "3/4 oz fresh lime juice.",
+        "spoken": "three quarters of an ounce fresh lime juice.",
+        "file": "audio/classic-margarita/5.mp3",
+        "seconds": 2.55
+      },
+      {
+        "n": 6,
+        "kind": "garnish",
+        "text": "Garnish: salt rim and a lime wheel.",
+        "spoken": "Garnish: salt rim and a lime wheel.",
+        "file": "audio/classic-margarita/6.mp3",
+        "seconds": 2.34
+      },
+      {
+        "n": 7,
+        "kind": "step",
+        "text": "Step 1. Salt the rim of the glass if you want it.",
+        "spoken": "Step one. Salt the rim of the glass if you want it.",
+        "file": "audio/classic-margarita/7.mp3",
+        "seconds": 3.06
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 2. Add all ingredients to a shaker with ice.",
+        "spoken": "Step two. Add all ingredients to a shaker with ice.",
+        "file": "audio/classic-margarita/8.mp3",
+        "seconds": 3.52
+      },
+      {
+        "n": 9,
+        "kind": "step",
+        "text": "Step 3. Shake well.",
+        "spoken": "Step three. Shake well.",
+        "file": "audio/classic-margarita/9.mp3",
+        "seconds": 1.47
+      },
+      {
+        "n": 10,
+        "kind": "step",
+        "text": "Step 4. Strain into the glass over fresh ice, or serve up.",
+        "spoken": "Step four. Strain into the glass over fresh ice, or serve up.",
+        "file": "audio/classic-margarita/10.mp3",
+        "seconds": 3.96
+      }
+    ],
+    "mojito": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Mojito.",
+        "spoken": "Mojito.",
+        "file": "audio/mojito/1.mp3",
+        "seconds": 0.89
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: highball glass.",
+        "spoken": "Glass: highball glass.",
+        "file": "audio/mojito/2.mp3",
+        "seconds": 1.48
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "2 oz white rum.",
+        "spoken": "two ounces white rum.",
+        "file": "audio/mojito/3.mp3",
+        "seconds": 1.47
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "3/4 oz fresh lime juice.",
+        "spoken": "three quarters of an ounce fresh lime juice.",
+        "file": "audio/mojito/4.mp3",
+        "seconds": 2.55
+      },
+      {
+        "n": 5,
+        "kind": "ingredient",
+        "text": "2 teaspoons sugar, or 1/2 oz simple syrup.",
+        "spoken": "two teaspoons sugar, or half an ounce simple syrup.",
+        "file": "audio/mojito/5.mp3",
+        "seconds": 3.32
+      },
+      {
+        "n": 6,
+        "kind": "ingredient",
+        "text": "6 mint leaves.",
+        "spoken": "six mint leaves.",
+        "file": "audio/mojito/6.mp3",
+        "seconds": 1.25
+      },
+      {
+        "n": 7,
+        "kind": "ingredient",
+        "text": "top with soda water.",
+        "spoken": "top with soda water.",
+        "file": "audio/mojito/7.mp3",
+        "seconds": 1.39
+      },
+      {
+        "n": 8,
+        "kind": "garnish",
+        "text": "Garnish: mint sprig and a lime wedge.",
+        "spoken": "Garnish: mint sprig and a lime wedge.",
+        "file": "audio/mojito/8.mp3",
+        "seconds": 2.47
+      },
+      {
+        "n": 9,
+        "kind": "step",
+        "text": "Step 1. Put the mint and sugar in the glass and press gently to release the mint oils. Don't shred the leaves.",
+        "spoken": "Step one. Put the mint and sugar in the glass and press gently to release the mint oils. Don't shred the leaves.",
+        "file": "audio/mojito/9.mp3",
+        "seconds": 7.02
+      },
+      {
+        "n": 10,
+        "kind": "step",
+        "text": "Step 2. Add the lime juice and fill the glass with crushed ice.",
+        "spoken": "Step two. Add the lime juice and fill the glass with crushed ice.",
+        "file": "audio/mojito/10.mp3",
+        "seconds": 4.2
+      },
+      {
+        "n": 11,
+        "kind": "step",
+        "text": "Step 3. Add the rum and stir well.",
+        "spoken": "Step three. Add the rum and stir well.",
+        "file": "audio/mojito/11.mp3",
+        "seconds": 2.32
+      },
+      {
+        "n": 12,
+        "kind": "step",
+        "text": "Step 4. Top with soda water.",
+        "spoken": "Step four. Top with soda water.",
+        "file": "audio/mojito/12.mp3",
+        "seconds": 2.15
+      }
+    ],
+    "cosmopolitan": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Cosmopolitan.",
+        "spoken": "Cosmopolitan.",
+        "file": "audio/cosmopolitan/1.mp3",
+        "seconds": 1.19
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: cocktail glass.",
+        "spoken": "Glass: cocktail glass.",
+        "file": "audio/cosmopolitan/2.mp3",
+        "seconds": 1.6
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "1 1/4 oz citrus vodka.",
+        "spoken": "one and a quarter ounces citrus vodka.",
+        "file": "audio/cosmopolitan/3.mp3",
+        "seconds": 2.7
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "1/2 oz Cointreau or triple sec.",
+        "spoken": "half an ounce Cointreau or triple sec.",
+        "file": "audio/cosmopolitan/4.mp3",
+        "seconds": 2.35
+      },
+      {
+        "n": 5,
+        "kind": "ingredient",
+        "text": "1/2 oz fresh lime juice.",
+        "spoken": "half an ounce fresh lime juice.",
+        "file": "audio/cosmopolitan/5.mp3",
+        "seconds": 2.03
+      },
+      {
+        "n": 6,
+        "kind": "ingredient",
+        "text": "1 oz cranberry juice.",
+        "spoken": "one ounce cranberry juice.",
+        "file": "audio/cosmopolitan/6.mp3",
+        "seconds": 1.71
+      },
+      {
+        "n": 7,
+        "kind": "garnish",
+        "text": "Garnish: orange peel or lime wheel.",
+        "spoken": "Garnish: orange peel or lime wheel.",
+        "file": "audio/cosmopolitan/7.mp3",
+        "seconds": 2.46
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 1. Add all ingredients to a shaker with ice.",
+        "spoken": "Step one. Add all ingredients to a shaker with ice.",
+        "file": "audio/cosmopolitan/8.mp3",
+        "seconds": 3.48
+      },
+      {
+        "n": 9,
+        "kind": "step",
+        "text": "Step 2. Shake well until chilled.",
+        "spoken": "Step two. Shake well until chilled.",
+        "file": "audio/cosmopolitan/9.mp3",
+        "seconds": 2.09
+      },
+      {
+        "n": 10,
+        "kind": "step",
+        "text": "Step 3. Strain into a chilled cocktail glass.",
+        "spoken": "Step three. Strain into a chilled cocktail glass.",
+        "file": "audio/cosmopolitan/10.mp3",
+        "seconds": 3.11
+      }
+    ],
+    "manhattan": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Manhattan.",
+        "spoken": "Manhattan.",
+        "file": "audio/manhattan/1.mp3",
+        "seconds": 0.87
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: cocktail glass.",
+        "spoken": "Glass: cocktail glass.",
+        "file": "audio/manhattan/2.mp3",
+        "seconds": 1.6
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "2 oz rye whiskey.",
+        "spoken": "two ounces rye whiskey.",
+        "file": "audio/manhattan/3.mp3",
+        "seconds": 1.53
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "1 oz sweet vermouth.",
+        "spoken": "one ounce sweet vermouth.",
+        "file": "audio/manhattan/4.mp3",
+        "seconds": 1.56
+      },
+      {
+        "n": 5,
+        "kind": "ingredient",
+        "text": "1 dash Angostura bitters.",
+        "spoken": "one dash Angostura bitters.",
+        "file": "audio/manhattan/5.mp3",
+        "seconds": 1.92
+      },
+      {
+        "n": 6,
+        "kind": "garnish",
+        "text": "Garnish: brandied cherry.",
+        "spoken": "Garnish: brandied cherry.",
+        "file": "audio/manhattan/6.mp3",
+        "seconds": 1.71
+      },
+      {
+        "n": 7,
+        "kind": "step",
+        "text": "Step 1. Add all ingredients to a mixing glass with ice.",
+        "spoken": "Step one. Add all ingredients to a mixing glass with ice.",
+        "file": "audio/manhattan/7.mp3",
+        "seconds": 4.05
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 2. Stir until well chilled.",
+        "spoken": "Step two. Stir until well chilled.",
+        "file": "audio/manhattan/8.mp3",
+        "seconds": 2.36
+      },
+      {
+        "n": 9,
+        "kind": "step",
+        "text": "Step 3. Strain into a chilled cocktail glass.",
+        "spoken": "Step three. Strain into a chilled cocktail glass.",
+        "file": "audio/manhattan/9.mp3",
+        "seconds": 3.11
+      }
+    ],
+    "martini": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Martini.",
+        "spoken": "Martini.",
+        "file": "audio/martini/1.mp3",
+        "seconds": 0.93
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: cocktail glass.",
+        "spoken": "Glass: cocktail glass.",
+        "file": "audio/martini/2.mp3",
+        "seconds": 1.6
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "2 oz gin.",
+        "spoken": "two ounces gin.",
+        "file": "audio/martini/3.mp3",
+        "seconds": 1.17
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "1/3 oz dry vermouth.",
+        "spoken": "a third of an ounce dry vermouth.",
+        "file": "audio/martini/4.mp3",
+        "seconds": 1.95
+      },
+      {
+        "n": 5,
+        "kind": "garnish",
+        "text": "Garnish: green olive or lemon twist.",
+        "spoken": "Garnish: green olive or lemon twist.",
+        "file": "audio/martini/5.mp3",
+        "seconds": 2.6
+      },
+      {
+        "n": 6,
+        "kind": "step",
+        "text": "Step 1. Add the gin and vermouth to a mixing glass with ice.",
+        "spoken": "Step one. Add the gin and vermouth to a mixing glass with ice.",
+        "file": "audio/martini/6.mp3",
+        "seconds": 4.22
+      },
+      {
+        "n": 7,
+        "kind": "step",
+        "text": "Step 2. Stir until well chilled.",
+        "spoken": "Step two. Stir until well chilled.",
+        "file": "audio/martini/7.mp3",
+        "seconds": 2.36
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 3. Strain into a chilled cocktail glass.",
+        "spoken": "Step three. Strain into a chilled cocktail glass.",
+        "file": "audio/martini/8.mp3",
+        "seconds": 3.11
+      }
+    ],
+    "daiquiri": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Daiquiri.",
+        "spoken": "Daiquiri.",
+        "file": "audio/daiquiri/1.mp3",
+        "seconds": 0.95
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: cocktail glass.",
+        "spoken": "Glass: cocktail glass.",
+        "file": "audio/daiquiri/2.mp3",
+        "seconds": 1.6
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "2 oz white rum.",
+        "spoken": "two ounces white rum.",
+        "file": "audio/daiquiri/3.mp3",
+        "seconds": 1.47
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "3/4 oz fresh lime juice.",
+        "spoken": "three quarters of an ounce fresh lime juice.",
+        "file": "audio/daiquiri/4.mp3",
+        "seconds": 2.55
+      },
+      {
+        "n": 5,
+        "kind": "ingredient",
+        "text": "3/4 oz simple syrup.",
+        "spoken": "three quarters of an ounce simple syrup.",
+        "file": "audio/daiquiri/5.mp3",
+        "seconds": 2.29
+      },
+      {
+        "n": 6,
+        "kind": "garnish",
+        "text": "Garnish: lime wheel, optional.",
+        "spoken": "Garnish: lime wheel, optional.",
+        "file": "audio/daiquiri/6.mp3",
+        "seconds": 2.04
+      },
+      {
+        "n": 7,
+        "kind": "step",
+        "text": "Step 1. Add all ingredients to a shaker with ice.",
+        "spoken": "Step one. Add all ingredients to a shaker with ice.",
+        "file": "audio/daiquiri/7.mp3",
+        "seconds": 3.48
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 2. Shake well until chilled.",
+        "spoken": "Step two. Shake well until chilled.",
+        "file": "audio/daiquiri/8.mp3",
+        "seconds": 2.09
+      },
+      {
+        "n": 9,
+        "kind": "step",
+        "text": "Step 3. Strain into a chilled cocktail glass.",
+        "spoken": "Step three. Strain into a chilled cocktail glass.",
+        "file": "audio/daiquiri/9.mp3",
+        "seconds": 3.11
+      }
+    ],
+    "negroni": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Negroni.",
+        "spoken": "Negroni.",
+        "file": "audio/negroni/1.mp3",
+        "seconds": 0.89
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: rocks glass.",
+        "spoken": "Glass: rocks glass.",
+        "file": "audio/negroni/2.mp3",
+        "seconds": 1.44
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "1 oz gin.",
+        "spoken": "one ounce gin.",
+        "file": "audio/negroni/3.mp3",
+        "seconds": 1.17
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "1 oz Campari.",
+        "spoken": "one ounce Campari.",
+        "file": "audio/negroni/4.mp3",
+        "seconds": 1.26
+      },
+      {
+        "n": 5,
+        "kind": "ingredient",
+        "text": "1 oz sweet vermouth.",
+        "spoken": "one ounce sweet vermouth.",
+        "file": "audio/negroni/5.mp3",
+        "seconds": 1.56
+      },
+      {
+        "n": 6,
+        "kind": "garnish",
+        "text": "Garnish: orange peel.",
+        "spoken": "Garnish: orange peel.",
+        "file": "audio/negroni/6.mp3",
+        "seconds": 1.59
+      },
+      {
+        "n": 7,
+        "kind": "step",
+        "text": "Step 1. Add all ingredients to the glass with ice.",
+        "spoken": "Step one. Add all ingredients to the glass with ice.",
+        "file": "audio/negroni/7.mp3",
+        "seconds": 3.46
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 2. Stir gently.",
+        "spoken": "Step two. Stir gently.",
+        "file": "audio/negroni/8.mp3",
+        "seconds": 1.58
+      },
+      {
+        "n": 9,
+        "kind": "step",
+        "text": "Step 3. Garnish with the orange peel.",
+        "spoken": "Step three. Garnish with the orange peel.",
+        "file": "audio/negroni/9.mp3",
+        "seconds": 2.56
+      }
+    ],
+    "paloma": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Paloma.",
+        "spoken": "Paloma.",
+        "file": "audio/paloma/1.mp3",
+        "seconds": 0.79
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: highball glass.",
+        "spoken": "Glass: highball glass.",
+        "file": "audio/paloma/2.mp3",
+        "seconds": 1.48
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "2 oz tequila.",
+        "spoken": "two ounces tequila.",
+        "file": "audio/paloma/3.mp3",
+        "seconds": 1.37
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "1/2 oz fresh lime juice.",
+        "spoken": "half an ounce fresh lime juice.",
+        "file": "audio/paloma/4.mp3",
+        "seconds": 2.03
+      },
+      {
+        "n": 5,
+        "kind": "ingredient",
+        "text": "pinch salt, optional.",
+        "spoken": "pinch salt, optional.",
+        "file": "audio/paloma/5.mp3",
+        "seconds": 1.36
+      },
+      {
+        "n": 6,
+        "kind": "ingredient",
+        "text": "4 oz grapefruit soda.",
+        "spoken": "four ounces grapefruit soda.",
+        "file": "audio/paloma/6.mp3",
+        "seconds": 1.89
+      },
+      {
+        "n": 7,
+        "kind": "garnish",
+        "text": "Garnish: lime or grapefruit wedge, optional salt rim.",
+        "spoken": "Garnish: lime or grapefruit wedge, optional salt rim.",
+        "file": "audio/paloma/7.mp3",
+        "seconds": 3.81
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 1. Fill the glass with ice.",
+        "spoken": "Step one. Fill the glass with ice.",
+        "file": "audio/paloma/8.mp3",
+        "seconds": 2.18
+      },
+      {
+        "n": 9,
+        "kind": "step",
+        "text": "Step 2. Add the tequila, lime juice, and salt.",
+        "spoken": "Step two. Add the tequila, lime juice, and salt.",
+        "file": "audio/paloma/9.mp3",
+        "seconds": 3.26
+      },
+      {
+        "n": 10,
+        "kind": "step",
+        "text": "Step 3. Top with grapefruit soda and stir gently.",
+        "spoken": "Step three. Top with grapefruit soda and stir gently.",
+        "file": "audio/paloma/10.mp3",
+        "seconds": 3.37
+      }
+    ],
+    "mai-tai": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Mai Tai.",
+        "spoken": "Mai Tai.",
+        "file": "audio/mai-tai/1.mp3",
+        "seconds": 0.92
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: rocks glass.",
+        "spoken": "Glass: rocks glass.",
+        "file": "audio/mai-tai/2.mp3",
+        "seconds": 1.44
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "1 oz Jamaican rum.",
+        "spoken": "one ounce Jamaican rum.",
+        "file": "audio/mai-tai/3.mp3",
+        "seconds": 1.71
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "1 oz rhum agricole.",
+        "spoken": "one ounce rhum agricole.",
+        "file": "audio/mai-tai/4.mp3",
+        "seconds": 1.73
+      },
+      {
+        "n": 5,
+        "kind": "ingredient",
+        "text": "1/2 oz orange curaçao.",
+        "spoken": "half an ounce orange curaçao.",
+        "file": "audio/mai-tai/5.mp3",
+        "seconds": 2.07
+      },
+      {
+        "n": 6,
+        "kind": "ingredient",
+        "text": "1/2 oz orgeat syrup.",
+        "spoken": "half an ounce orgeat syrup.",
+        "file": "audio/mai-tai/6.mp3",
+        "seconds": 1.8
+      },
+      {
+        "n": 7,
+        "kind": "ingredient",
+        "text": "1 oz fresh lime juice.",
+        "spoken": "one ounce fresh lime juice.",
+        "file": "audio/mai-tai/7.mp3",
+        "seconds": 1.86
+      },
+      {
+        "n": 8,
+        "kind": "ingredient",
+        "text": "1/4 oz simple syrup.",
+        "spoken": "a quarter of an ounce simple syrup.",
+        "file": "audio/mai-tai/8.mp3",
+        "seconds": 2.02
+      },
+      {
+        "n": 9,
+        "kind": "garnish",
+        "text": "Garnish: mint sprig and a lime shell.",
+        "spoken": "Garnish: mint sprig and a lime shell.",
+        "file": "audio/mai-tai/9.mp3",
+        "seconds": 2.29
+      },
+      {
+        "n": 10,
+        "kind": "step",
+        "text": "Step 1. Add all ingredients to a shaker with ice.",
+        "spoken": "Step one. Add all ingredients to a shaker with ice.",
+        "file": "audio/mai-tai/10.mp3",
+        "seconds": 3.48
+      },
+      {
+        "n": 11,
+        "kind": "step",
+        "text": "Step 2. Shake well.",
+        "spoken": "Step two. Shake well.",
+        "file": "audio/mai-tai/11.mp3",
+        "seconds": 1.43
+      },
+      {
+        "n": 12,
+        "kind": "step",
+        "text": "Step 3. Pour into a rocks glass, or strain over fresh crushed ice.",
+        "spoken": "Step three. Pour into a rocks glass, or strain over fresh crushed ice.",
+        "file": "audio/mai-tai/12.mp3",
+        "seconds": 4.57
+      }
+    ],
+    "espresso-martini": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Espresso Martini.",
+        "spoken": "Espresso Martini.",
+        "file": "audio/espresso-martini/1.mp3",
+        "seconds": 1.4
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: cocktail glass.",
+        "spoken": "Glass: cocktail glass.",
+        "file": "audio/espresso-martini/2.mp3",
+        "seconds": 1.6
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "1 2/3 oz vodka.",
+        "spoken": "one and two thirds ounces vodka.",
+        "file": "audio/espresso-martini/3.mp3",
+        "seconds": 2.15
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "1 oz coffee liqueur.",
+        "spoken": "one ounce coffee liqueur.",
+        "file": "audio/espresso-martini/4.mp3",
+        "seconds": 1.57
+      },
+      {
+        "n": 5,
+        "kind": "ingredient",
+        "text": "1 oz fresh espresso.",
+        "spoken": "one ounce fresh espresso.",
+        "file": "audio/espresso-martini/5.mp3",
+        "seconds": 1.63
+      },
+      {
+        "n": 6,
+        "kind": "ingredient",
+        "text": "1/3 oz simple syrup, optional.",
+        "spoken": "a third of an ounce simple syrup, optional.",
+        "file": "audio/espresso-martini/6.mp3",
+        "seconds": 2.7
+      },
+      {
+        "n": 7,
+        "kind": "garnish",
+        "text": "Garnish: three coffee beans.",
+        "spoken": "Garnish: three coffee beans.",
+        "file": "audio/espresso-martini/7.mp3",
+        "seconds": 1.9
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 1. Add all ingredients to a shaker with ice.",
+        "spoken": "Step one. Add all ingredients to a shaker with ice.",
+        "file": "audio/espresso-martini/8.mp3",
+        "seconds": 3.48
+      },
+      {
+        "n": 9,
+        "kind": "step",
+        "text": "Step 2. Shake hard to build the foam.",
+        "spoken": "Step two. Shake hard to build the foam.",
+        "file": "audio/espresso-martini/9.mp3",
+        "seconds": 2.34
+      },
+      {
+        "n": 10,
+        "kind": "step",
+        "text": "Step 3. Strain into a chilled cocktail glass.",
+        "spoken": "Step three. Strain into a chilled cocktail glass.",
+        "file": "audio/espresso-martini/10.mp3",
+        "seconds": 3.11
+      }
+    ],
+    "aperol-spritz": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Aperol Spritz.",
+        "spoken": "Aperol Spritz.",
+        "file": "audio/aperol-spritz/1.mp3",
+        "seconds": 1.25
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: large wine glass.",
+        "spoken": "Glass: large wine glass.",
+        "file": "audio/aperol-spritz/2.mp3",
+        "seconds": 1.87
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "3 oz Prosecco.",
+        "spoken": "three ounces Prosecco.",
+        "file": "audio/aperol-spritz/3.mp3",
+        "seconds": 1.65
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "2 oz Aperol.",
+        "spoken": "two ounces Aperol.",
+        "file": "audio/aperol-spritz/4.mp3",
+        "seconds": 1.47
+      },
+      {
+        "n": 5,
+        "kind": "ingredient",
+        "text": "1 oz soda water, a splash.",
+        "spoken": "one ounce soda water, a splash.",
+        "file": "audio/aperol-spritz/5.mp3",
+        "seconds": 2.22
+      },
+      {
+        "n": 6,
+        "kind": "garnish",
+        "text": "Garnish: orange slice.",
+        "spoken": "Garnish: orange slice.",
+        "file": "audio/aperol-spritz/6.mp3",
+        "seconds": 1.67
+      },
+      {
+        "n": 7,
+        "kind": "step",
+        "text": "Step 1. Fill the glass with ice.",
+        "spoken": "Step one. Fill the glass with ice.",
+        "file": "audio/aperol-spritz/7.mp3",
+        "seconds": 2.18
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 2. Add the Prosecco, then the Aperol.",
+        "spoken": "Step two. Add the Prosecco, then the Aperol.",
+        "file": "audio/aperol-spritz/8.mp3",
+        "seconds": 2.89
+      },
+      {
+        "n": 9,
+        "kind": "step",
+        "text": "Step 3. Top with a splash of soda and stir gently.",
+        "spoken": "Step three. Top with a splash of soda and stir gently.",
+        "file": "audio/aperol-spritz/9.mp3",
+        "seconds": 3.39
+      }
+    ],
+    "tom-collins": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Tom Collins.",
+        "spoken": "Tom Collins.",
+        "file": "audio/tom-collins/1.mp3",
+        "seconds": 1.08
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: Collins glass.",
+        "spoken": "Glass: Collins glass.",
+        "file": "audio/tom-collins/2.mp3",
+        "seconds": 1.52
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "1 1/2 oz gin.",
+        "spoken": "one and a half ounces gin.",
+        "file": "audio/tom-collins/3.mp3",
+        "seconds": 1.8
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "1 oz fresh lemon juice.",
+        "spoken": "one ounce fresh lemon juice.",
+        "file": "audio/tom-collins/4.mp3",
+        "seconds": 1.86
+      },
+      {
+        "n": 5,
+        "kind": "ingredient",
+        "text": "1/2 oz simple syrup.",
+        "spoken": "half an ounce simple syrup.",
+        "file": "audio/tom-collins/5.mp3",
+        "seconds": 1.64
+      },
+      {
+        "n": 6,
+        "kind": "ingredient",
+        "text": "top with soda water.",
+        "spoken": "top with soda water.",
+        "file": "audio/tom-collins/6.mp3",
+        "seconds": 1.39
+      },
+      {
+        "n": 7,
+        "kind": "garnish",
+        "text": "Garnish: lemon slice and a cherry.",
+        "spoken": "Garnish: lemon slice and a cherry.",
+        "file": "audio/tom-collins/7.mp3",
+        "seconds": 2.32
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 1. Add the gin, lemon juice, and syrup to the glass with ice.",
+        "spoken": "Step one. Add the gin, lemon juice, and syrup to the glass with ice.",
+        "file": "audio/tom-collins/8.mp3",
+        "seconds": 4.63
+      },
+      {
+        "n": 9,
+        "kind": "step",
+        "text": "Step 2. Top with soda water and stir gently.",
+        "spoken": "Step two. Top with soda water and stir gently.",
+        "file": "audio/tom-collins/9.mp3",
+        "seconds": 3.17
+      }
+    ],
+    "gimlet": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Gimlet.",
+        "spoken": "Gimlet.",
+        "file": "audio/gimlet/1.mp3",
+        "seconds": 0.78
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: cocktail glass.",
+        "spoken": "Glass: cocktail glass.",
+        "file": "audio/gimlet/2.mp3",
+        "seconds": 1.6
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "2 oz gin.",
+        "spoken": "two ounces gin.",
+        "file": "audio/gimlet/3.mp3",
+        "seconds": 1.17
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "3/4 oz fresh lime juice.",
+        "spoken": "three quarters of an ounce fresh lime juice.",
+        "file": "audio/gimlet/4.mp3",
+        "seconds": 2.55
+      },
+      {
+        "n": 5,
+        "kind": "ingredient",
+        "text": "3/4 oz simple syrup.",
+        "spoken": "three quarters of an ounce simple syrup.",
+        "file": "audio/gimlet/5.mp3",
+        "seconds": 2.29
+      },
+      {
+        "n": 6,
+        "kind": "garnish",
+        "text": "Garnish: lime wheel.",
+        "spoken": "Garnish: lime wheel.",
+        "file": "audio/gimlet/6.mp3",
+        "seconds": 1.47
+      },
+      {
+        "n": 7,
+        "kind": "step",
+        "text": "Step 1. Add all ingredients to a shaker with ice.",
+        "spoken": "Step one. Add all ingredients to a shaker with ice.",
+        "file": "audio/gimlet/7.mp3",
+        "seconds": 3.48
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 2. Shake well until chilled.",
+        "spoken": "Step two. Shake well until chilled.",
+        "file": "audio/gimlet/8.mp3",
+        "seconds": 2.09
+      },
+      {
+        "n": 9,
+        "kind": "step",
+        "text": "Step 3. Strain into a chilled cocktail glass.",
+        "spoken": "Step three. Strain into a chilled cocktail glass.",
+        "file": "audio/gimlet/9.mp3",
+        "seconds": 3.11
+      }
+    ],
+    "pina-colada": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "Piña Colada.",
+        "spoken": "Piña Colada.",
+        "file": "audio/pina-colada/1.mp3",
+        "seconds": 1.11
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: hurricane glass.",
+        "spoken": "Glass: hurricane glass.",
+        "file": "audio/pina-colada/2.mp3",
+        "seconds": 1.59
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "1 2/3 oz white rum.",
+        "spoken": "one and two thirds ounces white rum.",
+        "file": "audio/pina-colada/3.mp3",
+        "seconds": 2.32
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "1 oz coconut cream.",
+        "spoken": "one ounce coconut cream.",
+        "file": "audio/pina-colada/4.mp3",
+        "seconds": 1.79
+      },
+      {
+        "n": 5,
+        "kind": "ingredient",
+        "text": "1 2/3 oz pineapple juice.",
+        "spoken": "one and two thirds ounces pineapple juice.",
+        "file": "audio/pina-colada/5.mp3",
+        "seconds": 2.77
+      },
+      {
+        "n": 6,
+        "kind": "garnish",
+        "text": "Garnish: pineapple wedge and a cherry.",
+        "spoken": "Garnish: pineapple wedge and a cherry.",
+        "file": "audio/pina-colada/6.mp3",
+        "seconds": 2.38
+      },
+      {
+        "n": 7,
+        "kind": "step",
+        "text": "Step 1. Blend all ingredients with ice until smooth.",
+        "spoken": "Step one. Blend all ingredients with ice until smooth.",
+        "file": "audio/pina-colada/7.mp3",
+        "seconds": 3.94
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 2. Pour into the glass.",
+        "spoken": "Step two. Pour into the glass.",
+        "file": "audio/pina-colada/8.mp3",
+        "seconds": 1.9
+      },
+      {
+        "n": 9,
+        "kind": "step",
+        "text": "Step 3. No blender? Shake hard with ice and strain over crushed ice.",
+        "spoken": "Step three. No blender? Shake hard with ice and strain over crushed ice.",
+        "file": "audio/pina-colada/9.mp3",
+        "seconds": 4.95
+      }
+    ],
+    "french-75": [
+      {
+        "n": 1,
+        "kind": "name",
+        "text": "French 75.",
+        "spoken": "French 75.",
+        "file": "audio/french-75/1.mp3",
+        "seconds": 1.31
+      },
+      {
+        "n": 2,
+        "kind": "glass",
+        "text": "Glass: champagne flute.",
+        "spoken": "Glass: champagne flute.",
+        "file": "audio/french-75/2.mp3",
+        "seconds": 1.48
+      },
+      {
+        "n": 3,
+        "kind": "ingredient",
+        "text": "1 oz gin.",
+        "spoken": "one ounce gin.",
+        "file": "audio/french-75/3.mp3",
+        "seconds": 1.17
+      },
+      {
+        "n": 4,
+        "kind": "ingredient",
+        "text": "1/2 oz fresh lemon juice.",
+        "spoken": "half an ounce fresh lemon juice.",
+        "file": "audio/french-75/4.mp3",
+        "seconds": 1.98
+      },
+      {
+        "n": 5,
+        "kind": "ingredient",
+        "text": "2/3 oz simple syrup.",
+        "spoken": "two thirds of an ounce simple syrup.",
+        "file": "audio/french-75/5.mp3",
+        "seconds": 2.09
+      },
+      {
+        "n": 6,
+        "kind": "ingredient",
+        "text": "2 oz champagne.",
+        "spoken": "two ounces champagne.",
+        "file": "audio/french-75/6.mp3",
+        "seconds": 1.41
+      },
+      {
+        "n": 7,
+        "kind": "garnish",
+        "text": "Garnish: lemon twist.",
+        "spoken": "Garnish: lemon twist.",
+        "file": "audio/french-75/7.mp3",
+        "seconds": 1.62
+      },
+      {
+        "n": 8,
+        "kind": "step",
+        "text": "Step 1. Add the gin, lemon juice, and syrup to a shaker with ice.",
+        "spoken": "Step one. Add the gin, lemon juice, and syrup to a shaker with ice.",
+        "file": "audio/french-75/8.mp3",
+        "seconds": 4.63
+      },
+      {
+        "n": 9,
+        "kind": "step",
+        "text": "Step 2. Shake well.",
+        "spoken": "Step two. Shake well.",
+        "file": "audio/french-75/9.mp3",
+        "seconds": 1.43
+      },
+      {
+        "n": 10,
+        "kind": "step",
+        "text": "Step 3. Strain into the flute.",
+        "spoken": "Step three. Strain into the flute.",
+        "file": "audio/french-75/10.mp3",
+        "seconds": 2.07
+      },
+      {
+        "n": 11,
+        "kind": "step",
+        "text": "Step 4. Top with champagne.",
+        "spoken": "Step four. Top with champagne.",
+        "file": "audio/french-75/11.mp3",
+        "seconds": 1.98
+      }
+    ]
+  },
+  "prompts": {
+    "welcome": {
+      "text": "Welcome to Talk N Pour. Tap the button and say a drink name.",
+      "spoken": "Welcome to Talk N Pour. Tap the button and say a drink name.",
+      "file": "audio/prompts/welcome.mp3",
+      "seconds": 4.06,
+      "tts_text": "Welcome to Talk and Pour. Tap the button and say a drink name."
+    },
+    "not-found": {
+      "text": "I don't have a recipe for that. Here are a few close ones.",
+      "spoken": "I don't have a recipe for that. Here are a few close ones.",
+      "file": "audio/prompts/not-found.mp3",
+      "seconds": 3.56
+    },
+    "which-one": {
+      "text": "Which one did you mean?",
+      "spoken": "Which one did you mean?",
+      "file": "audio/prompts/which-one.mp3",
+      "seconds": 1.32
+    },
+    "did-you-mean": {
+      "text": "Did you mean",
+      "spoken": "Did you mean",
+      "file": "audio/prompts/did-you-mean.mp3",
+      "seconds": 0.87
+    },
+    "or": {
+      "text": "or",
+      "spoken": "or",
+      "file": "audio/prompts/or.mp3",
+      "seconds": 0.53
+    },
+    "stopping": {
+      "text": "Okay, stopping.",
+      "spoken": "Okay, stopping.",
+      "file": "audio/prompts/stopping.mp3",
+      "seconds": 1.19
+    },
+    "again": {
+      "text": "Here it is again.",
+      "spoken": "Here it is again.",
+      "file": "audio/prompts/again.mp3",
+      "seconds": 1.19
+    },
+    "last-line": {
+      "text": "That's the last line. Say repeat, or ask for another drink.",
+      "spoken": "That's the last line. Say repeat, or ask for another drink.",
+      "file": "audio/prompts/last-line.mp3",
+      "seconds": 3.85
+    }
+  }
+}

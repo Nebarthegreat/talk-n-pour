@@ -128,16 +128,115 @@
 
   function rate() { return parseFloat(els.rate.value) || 0.95; }
 
+  // ---------- Pre-made natural voice clips ----------
+  // manifest.json maps each recipe line to audio/<recipe-id>/<n>.mp3 (n starts at 1),
+  // plus fixed prompts under audio/prompts/. Missing clip -> browser speechSynthesis.
+  var manifest = null;
+  var player = new Audio();
+  player.preload = "auto";
+  var preloader = new Audio();
+  preloader.preload = "auto";
+  var audioUnlocked = false;
+  // 0.05 s of silence, played inside a tap so iPhone/Safari allows later playback.
+  var SILENT = "data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQIAAAAAAA==";
+
+  function unlockAudio() {
+    if (audioUnlocked) return;
+    audioUnlocked = true;
+    try {
+      // Use a separate element so unlocking never interrupts a clip on the main player.
+      var unlocker = new Audio(SILENT);
+      var p = unlocker.play();
+      if (p && p.catch) p.catch(function () { audioUnlocked = false; });
+    } catch (e) { audioUnlocked = false; }
+  }
+  ["pointerdown", "touchend", "click", "keydown"].forEach(function (ev) {
+    document.addEventListener(ev, unlockAudio, { passive: true });
+  });
+
+  function loadManifest() {
+    return fetch("audio/manifest.json", { cache: "no-cache" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (m) { manifest = m; })
+      .catch(function () { manifest = null; });
+  }
+
+  function lineClip(recipe, i) {
+    if (!manifest || !recipe) return null;
+    var ls = manifest.recipes[recipe.id];
+    return ls && ls[i] ? ls[i].file : null;
+  }
+  function promptClip(id) {
+    return manifest && manifest.prompts[id] ? manifest.prompts[id].file : null;
+  }
+  function nameClip(recipe) { return lineClip(recipe, 0); }
+
+  function preload(src) {
+    if (!src) return;
+    try { if (preloader.getAttribute("src") !== src) { preloader.src = src; preloader.load(); } } catch (e) { /* ignore */ }
+  }
+
+  function stopAudio() {
+    player.onended = null;
+    player.onerror = null;
+    try { player.pause(); } catch (e) { /* ignore */ }
+  }
+
   function cancelSpeech() {
     state.speakToken++;
     state.speaking = false;
+    stopAudio();
     if (hasTTS) speechSynthesis.cancel();
   }
 
+  // Play a pre-made clip; if it is missing or fails, fall back to browser speech.
+  function speakClip(src, text, onDone) {
+    state.lastSpoken = text;
+    if (!src) { speakTTS(text, onDone); return; }
+    var token = ++state.speakToken;
+    stopAudio();
+    if (hasTTS) speechSynthesis.cancel();
+    state.speaking = true;
+    player.src = src;
+    player.playbackRate = rate();
+    player.onended = function () {
+      if (token !== state.speakToken) return;
+      state.speaking = false;
+      if (onDone) onDone();
+    };
+    player.onerror = function () {
+      if (token !== state.speakToken) return;
+      speakTTS(text, onDone);
+    };
+    var p = player.play();
+    if (p && p.catch) p.catch(function () {
+      if (token !== state.speakToken) return;
+      // Autoplay refused or file unavailable: use the browser voice.
+      speakTTS(text, onDone);
+    });
+  }
+
+  // Play several clips in a row (used for prompts + suggestion names).
+  function speakSequence(items, onDone) {
+    var i = 0;
+    function step() {
+      if (i >= items.length) { if (onDone) onDone(); return; }
+      var it = items[i++];
+      if (i < items.length) preload(items[i].src);
+      speakClip(it.src, it.text, function () { setTimeout(step, 200); });
+    }
+    step();
+  }
+
   function speak(text, onDone) {
+    speakTTS(text, onDone);
+  }
+
+  function speakTTS(text, onDone) {
     state.lastSpoken = text;
     if (!hasTTS) { if (onDone) onDone(); return; }
     var token = ++state.speakToken;
+    stopAudio();
     speechSynthesis.cancel();
     var u = new SpeechSynthesisUtterance(TNP.speakable(text));
     if (voice) u.voice = voice;
@@ -170,8 +269,10 @@
     var line = state.lines[i];
     highlightLine(line);
     var single = forceSingle || state.stepMode;
+    preload(i + 1 < state.lines.length ? lineClip(state.current, i + 1) : null);
     setStatus(single ? "Step mode — say “next” or tap Next." : "Reading " + state.current.name + "… say “stop”, “repeat”, or “next”.");
-    speak(line.text, function () {
+    var nextClip = i + 1 < state.lines.length ? lineClip(state.current, i + 1) : null;
+    speakClip(lineClip(state.current, i), line.text, function () {
       if (single) {
         if (i === state.lines.length - 1) {
           setStatus("That's the last line. Say “repeat” or ask for another drink.");
@@ -200,8 +301,12 @@
   function repeat() {
     if (state.current) {
       var i = Math.max(0, Math.min(state.index, state.lines.length - 1));
-      if (state.stepMode) { cancelSpeech(); speakFrom(i, true); }
-      else { cancelSpeech(); speakFrom(0, false); }
+      var step = state.stepMode;
+      cancelSpeech();
+      speakClip(promptClip("again"), "Here it is again.", function () {
+        var token = state.speakToken;
+        setTimeout(function () { if (token === state.speakToken) speakFrom(step ? i : 0, step); }, 200);
+      });
     } else if (state.lastSpoken) {
       speak(state.lastSpoken);
     }
@@ -223,6 +328,7 @@
     stopListening();
     highlightLine(null);
     setStatus("Stopped. Tap to talk.");
+    speakClip(promptClip("stopping"), "Okay, stopping.");
   }
 
   // ---------- Speech input ----------
@@ -340,7 +446,7 @@
       showSuggestions(result.suggestions, lead);
       els.controls.hidden = true;
       setStatus(lead);
-      speak(lead + " " + names(result.suggestions) + "?");
+      speakSequence(suggestionClips("which-one", lead, result.suggestions));
     } else {
       cancelSpeech();
       state.current = null;
@@ -349,8 +455,18 @@
       var msg = "I don't have a recipe for that.";
       showSuggestions(result.suggestions, msg + " Did you mean one of these?");
       setStatus(msg + " Closest: " + result.suggestions.map(function (r) { return r.name; }).join(", ") + ".");
-      speak(msg + " Did you mean " + names(result.suggestions) + "?");
+      speakSequence(suggestionClips("not-found", msg + " Did you mean", result.suggestions));
     }
+  }
+
+  // "Which one did you mean?" / "I don't have a recipe..., here are a few close ones." then the names.
+  function suggestionClips(promptId, leadText, list) {
+    var items = [{ src: promptClip(promptId), text: leadText }];
+    list.forEach(function (r, i) {
+      if (i > 0) items.push({ src: promptClip("or"), text: "or" });
+      items.push({ src: nameClip(r), text: r.name });
+    });
+    return items;
   }
 
   function names(list) {
@@ -385,6 +501,7 @@
   });
   els.rate.addEventListener("input", function () {
     els.rateVal.textContent = parseFloat(els.rate.value).toFixed(2).replace(/0$/, "") + "×";
+    try { player.playbackRate = rate(); } catch (e) { /* ignore */ }
   });
 
   document.addEventListener("keydown", function (ev) {
@@ -457,6 +574,8 @@
       .then(function (data) { return data.recipes; });
   }
 
+  loadManifest();
+
   loadRecipes().then(function (list) {
     recipes = list;
     renderList();
@@ -472,6 +591,8 @@
     getState: function () { return state; },
     getRecipes: function () { return recipes; },
     getCategory: function () { return activeCategory; },
+    getManifest: function () { return manifest; },
+    getPlayer: function () { return player; },
     support: { recognition: !!SR, tts: hasTTS, ios: isIOS, secure: isSecure }
   };
 })();

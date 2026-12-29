@@ -72,6 +72,30 @@ Where an older craft recipe overlapped a Dive Bar drink, the Dive Bar build repl
 
 Specs are in US ounces (1 oz = 30 ml). House specs vary, so edit `recipes.json` to match yours. Each recipe has an id, name, category, aliases, glass, ingredients, optional garnish, and steps.
 
+## Voice
+
+Recipes are read with pre-made audio clips instead of the browser's built-in voice, which sounds robotic. The clips were generated on a computer with **Kokoro-82M**, a free, open-source neural text-to-speech model (Apache-2.0 license, which allows commercial use). The voice is **am_michael**, a warm American male voice, at normal speed. No paid service, account, or API key is involved, and nothing is generated while the app runs. The browser just plays MP3 files.
+
+- `audio/<recipe-id>/<n>.mp3`: one clip per spoken line. `n` starts at 1 and follows the reading order: 1 is the drink name, 2 is the glass, then each ingredient, the garnish if there is one, and then each step. For example, `audio/whiskey-coke/1.mp3` says "Whiskey & Coke."
+- `audio/prompts/`: fixed lines.
+  - `welcome.mp3`: welcome line. It is generated but not played automatically.
+  - `again.mp3`: "Here it is again." Plays before a repeat.
+  - `stopping.mp3`: "Okay, stopping."
+  - `not-found.mp3`: "I don't have a recipe for that. Here are a few close ones."
+  - `which-one.mp3`: "Which one did you mean?"
+  - `or.mp3`: "or", placed between suggested drink names.
+  - `last-line.mp3`: end-of-recipe line. It is generated but not used yet.
+- `audio/manifest.json`: lists every clip with its text, the spoken form of that text, and its length.
+- Format: MP3, mono, 24 kHz, 56 kbps.
+
+The speed slider changes the playback speed. Stop, repeat, next, and step-by-step all work with the clips. If a clip is missing or won't play, that line falls back to the browser's built-in voice. On iPhone, audio can only start after a tap, so the first tap on the page unlocks playback.
+
+### Using your own recordings
+
+Bobby or Anthony can replace any clip with their own recording. Keep the same file name and location, for example `audio/margarita/3.mp3`, and use MP3 (mono is best). The manifest doesn't need to change unless you rename files. To see what each clip should say, look up its `spoken` text in `audio/manifest.json`. Record in a quiet room, trim the silence at the start and end, and keep the volume similar across clips.
+
+To regenerate the Kokoro clips after editing recipes, rebuild the line list from `matcher.js` (`recipeLines` + `speakable`) and rerun the generator. The generator lives outside the repo, on the build machine.
+
 ## Browser notes
 
 - **Chrome on Android or desktop:** best support for speech recognition.
@@ -87,6 +111,7 @@ cd talk-n-pour
 python3 -m http.server 8000
 # open http://localhost:8000
 node tests/matcher.test.js   # fuzzy-match + command unit tests
+node tests/audio.test.js     # every recipe line has an audio clip
 ```
 
 Opening `index.html` directly as a file won't load `recipes.json`. Use a web server.
@@ -98,7 +123,9 @@ Opening `index.html` directly as a file won't load `recipes.json`. Use a web ser
 - `app.js`: mic input, speech output, commands, step mode, screen updates
 - `matcher.js`: drink-name matching (filler-word stripping, aliases, edit distance), command parsing, speech-friendly amounts. Runs in the browser and in Node for tests.
 - `recipes.json`: the recipes, with a `category` field (Dive Bar + Complex Classics)
-- `tests/matcher.test.js`: unit tests
+- `tests/matcher.test.js`: matching and command unit tests
+- `tests/audio.test.js`: checks that every recipe line has a manifest entry and an MP3 file
+- `audio/`: pre-made voice clips and `manifest.json`
 
 ## Next steps
 
